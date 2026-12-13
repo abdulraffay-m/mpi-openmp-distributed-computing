@@ -1,0 +1,450 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       2.600330         0.000001
+time 13.001667 s   (per step 2.600333 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=1 cores=1 time=13.001667 per_step=2.600333
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       2.611612         0.000002
+time 13.058083 s   (per step 2.611617 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=1 cores=1 time=13.058083 per_step=2.611617
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       2.763490         0.000001
+time 13.817466 s   (per step 2.763493 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=1 cores=1 time=13.817466 per_step=2.763493
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       2.808634         0.000002
+time 14.043190 s   (per step 2.808638 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=1 cores=1 time=14.043190 per_step=2.808638
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       2.720739         0.000001
+time 13.603711 s   (per step 2.720742 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=1 cores=1 time=13.603711 per_step=2.720742
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       1.597132         0.133101
+     1       256       1.596650         0.133728
+time 8.651991 s   (per step 1.730398 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=1 cores=2 time=8.651991 per_step=1.730398
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       1.625632         0.124143
+     1       256       1.613840         0.136221
+time 8.750420 s   (per step 1.750084 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=1 cores=2 time=8.750420 per_step=1.750084
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       1.645182         0.126753
+     1       256       1.653553         0.118912
+time 8.862427 s   (per step 1.772485 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=1 cores=2 time=8.862427 per_step=1.772485
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       1.678974         0.128497
+     1       256       1.665330         0.142150
+time 9.037607 s   (per step 1.807521 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=1 cores=2 time=9.037607 per_step=1.807521
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       1.578815         0.137665
+     1       256       1.585942         0.130688
+time 8.583287 s   (per step 1.716657 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=1 cores=2 time=8.583287 per_step=1.716657
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 4, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       128       1.042790         0.197181
+     1       128       0.893095         0.346775
+     2       128       0.961522         0.277522
+     3       128       0.995122         0.244507
+time 6.200146 s   (per step 1.240029 s)
+RESULT task=3.3 method=ring m=1024 p=4 threads=1 cores=4 time=6.200146 per_step=1.240029
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 4, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       128       0.966773         0.255902
+     1       128       0.982659         0.239107
+     2       128       0.984432         0.237965
+     3       128       1.026308         0.195932
+time 6.113488 s   (per step 1.222698 s)
+RESULT task=3.3 method=ring m=1024 p=4 threads=1 cores=4 time=6.113488 per_step=1.222698
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 4, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       128       1.000671         0.225855
+     1       128       0.997441         0.227957
+     2       128       0.987808         0.238756
+     3       128       0.961044         0.264761
+time 6.133222 s   (per step 1.226644 s)
+RESULT task=3.3 method=ring m=1024 p=4 threads=1 cores=4 time=6.133222 per_step=1.226644
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 4, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       128       0.964883         0.247666
+     1       128       0.948372         0.263846
+     2       128       1.012580         0.199638
+     3       128       0.952839         0.259523
+time 6.062845 s   (per step 1.212569 s)
+RESULT task=3.3 method=ring m=1024 p=4 threads=1 cores=4 time=6.062845 per_step=1.212569
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 4, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       128       0.943750         0.263030
+     1       128       1.019259         0.187521
+     2       128       0.929096         0.279446
+     3       128       0.991013         0.217128
+time 6.042847 s   (per step 1.208569 s)
+RESULT task=3.3 method=ring m=1024 p=4 threads=1 cores=4 time=6.042847 per_step=1.208569
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 8, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0        64       0.539200         0.428803
+     1        64       0.623422         0.344826
+     2        64       0.639022         0.329324
+     3        64       0.632443         0.336221
+     4        64       0.659953         0.307403
+     5        64       0.654803         0.313989
+     6        64       0.569065         0.399445
+     7        64       0.671607         0.294450
+time 4.844348 s   (per step 0.968870 s)
+RESULT task=3.3 method=ring m=1024 p=8 threads=1 cores=8 time=4.844348 per_step=0.968870
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 4: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 6: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 5: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 7: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 8, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0        64       0.612540         0.330549
+     1        64       0.631820         0.310960
+     2        64       0.605101         0.337308
+     3        64       0.640797         0.302831
+     4        64       0.610707         0.333583
+     5        64       0.600949         0.342376
+     6        64       0.598926         0.345345
+     7        64       0.566594         0.377899
+time 4.722780 s   (per step 0.944556 s)
+RESULT task=3.3 method=ring m=1024 p=8 threads=1 cores=8 time=4.722780 per_step=0.944556
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 5: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 7: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 4: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 6: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 8, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0        64       0.627686         0.351738
+     1        64       0.601349         0.377431
+     2        64       0.597470         0.381729
+     3        64       0.612909         0.369943
+     4        64       0.676540         0.306043
+     5        64       0.635959         0.346611
+     6        64       0.614141         0.368497
+     7        64       0.618054         0.365013
+time 4.915455 s   (per step 0.983091 s)
+RESULT task=3.3 method=ring m=1024 p=8 threads=1 cores=8 time=4.915455 per_step=0.983091
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 4: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 6: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 5: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 7: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 8, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0        64       0.608948         0.333340
+     1        64       0.606126         0.335330
+     2        64       0.610630         0.332168
+     3        64       0.607274         0.335650
+     4        64       0.650373         0.292329
+     5        64       0.597237         0.342374
+     6        64       0.639790         0.301977
+     7        64       0.585962         0.356417
+time 4.715022 s   (per step 0.943004 s)
+RESULT task=3.3 method=ring m=1024 p=8 threads=1 cores=8 time=4.715022 per_step=0.943004
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 4: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 5: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 6: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 7: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 8, threads = 1, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0        64       0.596377         0.331825
+     1        64       0.641411         0.286219
+     2        64       0.622026         0.304423
+     3        64       0.620893         0.303949
+     4        64       0.558541         0.366991
+     5        64       0.640177         0.287495
+     6        64       0.554243         0.374062
+     7        64       0.576622         0.351649
+time 4.641629 s   (per step 0.928326 s)
+RESULT task=3.3 method=ring m=1024 p=8 threads=1 cores=8 time=4.641629 per_step=0.928326
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 4: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 5: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 6: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 7: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 1 : mpirun -hosts localhost -genv OMP_NUM_THREADS 6 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       0.847403         0.000001
+time 4.237032 s   (per step 0.847406 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=6 cores=6 time=4.237032 per_step=0.847406
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 2 : mpirun -hosts localhost -genv OMP_NUM_THREADS 6 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       0.815099         0.000002
+time 4.075532 s   (per step 0.815106 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=6 cores=6 time=4.075532 per_step=0.815106
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 3 : mpirun -hosts localhost -genv OMP_NUM_THREADS 6 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       0.838142         0.000002
+time 4.190727 s   (per step 0.838145 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=6 cores=6 time=4.190727 per_step=0.838145
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 4 : mpirun -hosts localhost -genv OMP_NUM_THREADS 6 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       0.847173         0.000002
+time 4.235885 s   (per step 0.847177 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=6 cores=6 time=4.235885 per_step=0.847177
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 5 : mpirun -hosts localhost -genv OMP_NUM_THREADS 6 -n 1 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 1, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       0.834898         0.000001
+time 4.174506 s   (per step 0.834901 s)
+RESULT task=3.3 method=ring m=1024 p=1 threads=6 cores=6 time=4.174506 per_step=0.834901
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 1 : mpirun -f /etc/opt/hosts -ppn 1 -genv OMP_NUM_THREADS 6 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       0.567028         0.118684
+     1       256       0.558005         0.128405
+time 3.432143 s   (per step 0.686429 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=6 cores=12 time=3.432143 per_step=0.686429
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 2 : mpirun -f /etc/opt/hosts -ppn 1 -genv OMP_NUM_THREADS 6 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       0.544141         0.111384
+     1       256       0.530935         0.124758
+time 3.278936 s   (per step 0.655787 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=6 cores=12 time=3.278936 per_step=0.655787
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 3 : mpirun -f /etc/opt/hosts -ppn 1 -genv OMP_NUM_THREADS 6 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       0.572870         0.101215
+     1       256       0.544146         0.130600
+time 3.373845 s   (per step 0.674769 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=6 cores=12 time=3.373845 per_step=0.674769
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 4 : mpirun -f /etc/opt/hosts -ppn 1 -genv OMP_NUM_THREADS 6 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       0.511351         0.124206
+     1       256       0.526549         0.109003
+time 3.177950 s   (per step 0.635590 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=6 cores=12 time=3.177950 per_step=0.635590
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+### run 5 : mpirun -f /etc/opt/hosts -ppn 1 -genv OMP_NUM_THREADS 6 -n 2 bin/task3_3 1024 ring
+=== Task 3.3: scaling, m = 1024, batch = 512, S = 5, p = 2, threads = 6, all-reduce = ring_allreduce ===
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 5   G7(m-1,m-1) = -20
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       0.576109         0.109625
+     1       256       0.560212         0.125434
+time 3.428865 s   (per step 0.685773 s)
+RESULT task=3.3 method=ring m=1024 p=2 threads=6 cores=12 time=3.428865 per_step=0.685773
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = 0.0008697509765625

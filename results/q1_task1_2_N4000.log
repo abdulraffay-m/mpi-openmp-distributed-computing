@@ -1,0 +1,415 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 1 ===
+Time of each step (slowest process):
+  Scatterv A :   0.129015 s
+  Bcast B    :   0.000009 s
+  compute    :  53.116974 s
+  Gatherv C  :   0.217245 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    53.116974     0.346269        610.4
+time 53.463247 s
+RESULT task=1.2 N=4000 p=1 threads=1 time=53.463247
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 1 ===
+Time of each step (slowest process):
+  Scatterv A :   0.138363 s
+  Bcast B    :   0.000003 s
+  compute    :  53.636946 s
+  Gatherv C  :   0.192719 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    53.636946     0.331084        610.4
+time 53.968035 s
+RESULT task=1.2 N=4000 p=1 threads=1 time=53.968035
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 1 ===
+Time of each step (slowest process):
+  Scatterv A :   0.141306 s
+  Bcast B    :   0.000004 s
+  compute    :  53.211197 s
+  Gatherv C  :   0.201960 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    53.211197     0.343270        610.4
+time 53.554471 s
+RESULT task=1.2 N=4000 p=1 threads=1 time=53.554471
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 1 ===
+Time of each step (slowest process):
+  Scatterv A :   0.137666 s
+  Bcast B    :   0.000005 s
+  compute    :  53.322447 s
+  Gatherv C  :   0.193812 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    53.322447     0.331483        610.4
+time 53.653934 s
+RESULT task=1.2 N=4000 p=1 threads=1 time=53.653934
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 1 ===
+Time of each step (slowest process):
+  Scatterv A :   0.136737 s
+  Bcast B    :   0.000003 s
+  compute    :  55.391233 s
+  Gatherv C  :   0.280108 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    55.391233     0.416848        610.4
+time 55.808086 s
+RESULT task=1.2 N=4000 p=1 threads=1 time=55.808086
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 2 ===
+Time of each step (slowest process):
+  Scatterv A :   0.175357 s
+  Bcast B    :   0.176442 s
+  compute    :  30.902256 s
+  Gatherv C  :   1.071645 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    30.902256     0.780001        488.3
+     1     2000    30.257452     1.423402        244.1
+time 31.682361 s
+RESULT task=1.2 N=4000 p=2 threads=1 time=31.682361
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 2 ===
+Time of each step (slowest process):
+  Scatterv A :   0.284232 s
+  Bcast B    :   0.241241 s
+  compute    :  30.155886 s
+  Gatherv C  :   1.052309 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    30.155886     0.840804        488.3
+     1     2000    29.418129     1.577781        244.1
+time 30.996728 s
+RESULT task=1.2 N=4000 p=2 threads=1 time=30.996728
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 2 ===
+Time of each step (slowest process):
+  Scatterv A :   0.166053 s
+  Bcast B    :   0.172350 s
+  compute    :  30.152954 s
+  Gatherv C  :   0.965288 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    30.152954     0.644933        488.3
+     1     2000    29.493303     1.303691        244.1
+time 30.797937 s
+RESULT task=1.2 N=4000 p=2 threads=1 time=30.797937
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 2 ===
+Time of each step (slowest process):
+  Scatterv A :   0.149099 s
+  Bcast B    :   0.245046 s
+  compute    :  30.739048 s
+  Gatherv C  :   1.061814 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    30.739048     0.726337        488.3
+     1     2000    30.008911     1.455860        244.1
+time 31.465425 s
+RESULT task=1.2 N=4000 p=2 threads=1 time=31.465425
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 2 ===
+Time of each step (slowest process):
+  Scatterv A :   0.172916 s
+  Bcast B    :   0.208044 s
+  compute    :  31.186760 s
+  Gatherv C  :   1.098676 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    31.186760     0.705050        488.3
+     1     2000    30.411448     1.479636        244.1
+time 31.891855 s
+RESULT task=1.2 N=4000 p=2 threads=1 time=31.891855
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 4 ===
+Time of each step (slowest process):
+  Scatterv A :   0.181002 s
+  Bcast B    :   0.434956 s
+  compute    :  18.270251 s
+  Gatherv C  :   0.945213 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    18.270251     0.825768        427.2
+     1     1000    17.569015     1.453826        183.1
+     2     1000    17.751305     1.169204        183.1
+     3     1000    17.681741     1.411636        183.1
+time 19.096081 s
+RESULT task=1.2 N=4000 p=4 threads=1 time=19.096081
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 4 ===
+Time of each step (slowest process):
+  Scatterv A :   0.178983 s
+  Bcast B    :   0.381803 s
+  compute    :  18.221200 s
+  Gatherv C  :   0.549111 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    18.221200     0.823685        427.2
+     1     1000    18.071243     0.972374        183.1
+     2     1000    17.846609     1.034430        183.1
+     3     1000    18.028731     1.006174        183.1
+time 19.046185 s
+RESULT task=1.2 N=4000 p=4 threads=1 time=19.046185
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 4 ===
+Time of each step (slowest process):
+  Scatterv A :   0.135416 s
+  Bcast B    :   0.375825 s
+  compute    :  19.005278 s
+  Gatherv C  :   0.970783 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    19.005278     0.752826        427.2
+     1     1000    18.351961     1.402891        183.1
+     2     1000    18.686249     0.919024        183.1
+     3     1000    18.436884     1.319923        183.1
+time 19.758138 s
+RESULT task=1.2 N=4000 p=4 threads=1 time=19.758138
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 4 ===
+Time of each step (slowest process):
+  Scatterv A :   1.104856 s
+  Bcast B    :   1.860632 s
+  compute    :  18.105522 s
+  Gatherv C  :   0.671098 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    18.105522     2.359711        427.2
+     1     1000    17.782468     2.682005        183.1
+     2     1000    18.022533     2.239051        183.1
+     3     1000    17.783476     2.637159        183.1
+time 20.465338 s
+RESULT task=1.2 N=4000 p=4 threads=1 time=20.465338
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 4 ===
+Time of each step (slowest process):
+  Scatterv A :   0.171621 s
+  Bcast B    :   0.639512 s
+  compute    :  17.917180 s
+  Gatherv C  :   0.787547 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    17.917180     0.963955        427.2
+     1     1000    17.734509     1.146045        183.1
+     2     1000    17.681108     1.066423        183.1
+     3     1000    17.386621     1.488825        183.1
+time 18.881183 s
+RESULT task=1.2 N=4000 p=4 threads=1 time=18.881183
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 8 ===
+Time of each step (slowest process):
+  Scatterv A :   0.249629 s
+  Bcast B    :   0.983373 s
+  compute    :  17.175635 s
+  Gatherv C  :   1.231113 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    17.175635     1.541593        396.7
+     1      500    16.479544     2.235349        152.6
+     2      500    16.459044     1.832345        152.6
+     3      500    16.544499     2.106646        152.6
+     4      500    16.303019     1.954929        152.6
+     5      500    16.589667     2.124400        152.6
+     6      500    16.540529     1.780565        152.6
+     7      500    16.575512     2.137650        152.6
+time 18.717278 s
+RESULT task=1.2 N=4000 p=8 threads=1 time=18.717278
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+  C(N-1,N-1)  =     17   (printed by rank 7)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 8 ===
+Time of each step (slowest process):
+  Scatterv A :   0.358071 s
+  Bcast B    :   0.803232 s
+  compute    :  16.525591 s
+  Gatherv C  :   0.924566 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    16.525591     1.243307        396.7
+     1      500    15.997929     1.733940        152.6
+     2      500    15.829030     1.626968        152.6
+     3      500    16.033174     1.735027        152.6
+     4      500    15.943280     1.566348        152.6
+     5      500    15.950079     1.782369        152.6
+     6      500    15.998741     1.545968        152.6
+     7      500    15.950264     1.768286        152.6
+time 17.768955 s
+RESULT task=1.2 N=4000 p=8 threads=1 time=17.768955
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+  C(N-1,N-1)  =     17   (printed by rank 7)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 8 ===
+Time of each step (slowest process):
+  Scatterv A :   0.921868 s
+  Bcast B    :   3.053719 s
+  compute    :  16.589216 s
+  Gatherv C  :   1.014559 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    16.589216     3.443139        396.7
+     1      500    15.923949     4.107320        152.6
+     2      500    15.843297     3.971197        152.6
+     3      500    15.934968     4.090376        152.6
+     4      500    15.909747     3.865774        152.6
+     5      500    15.924155     4.102144        152.6
+     6      500    15.916936     3.940353        152.6
+     7      500    15.934472     4.079448        152.6
+time 20.032408 s
+RESULT task=1.2 N=4000 p=8 threads=1 time=20.032408
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+  C(N-1,N-1)  =     17   (printed by rank 7)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 8 ===
+Time of each step (slowest process):
+  Scatterv A :   0.133614 s
+  Bcast B    :   0.553309 s
+  compute    :  17.265531 s
+  Gatherv C  :   1.378016 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    17.265531     0.986192        396.7
+     1      500    16.482477     1.761523        152.6
+     2      500    16.247830     1.719611        152.6
+     3      500    16.292065     1.959016        152.6
+     4      500    16.404489     1.595511        152.6
+     5      500    16.270454     1.977047        152.6
+     6      500    16.269563     1.771516        152.6
+     7      500    16.393148     1.843399        152.6
+time 18.251800 s
+RESULT task=1.2 N=4000 p=8 threads=1 time=18.251800
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+  C(N-1,N-1)  =     17   (printed by rank 7)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_2 4000
+=== Task 1.2: Version A (Scatterv + Bcast + Gatherv), N = 4000, p = 8 ===
+Time of each step (slowest process):
+  Scatterv A :   0.596689 s
+  Bcast B    :   2.492176 s
+  compute    :  16.717654 s
+  Gatherv C  :   2.232883 s
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    16.717654     2.923174        396.7
+     1      500    15.879015     3.758537        152.6
+     2      500    15.925783     3.528370        152.6
+     3      500    15.464536     4.169585        152.6
+     4      500    15.685440     3.736384        152.6
+     5      500    15.735165     3.903122        152.6
+     6      500    15.815711     3.574830        152.6
+     7      500    15.841822     3.786033        152.6
+time 19.640863 s
+RESULT task=1.2 N=4000 p=8 threads=1 time=19.640863
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+  C(N-1,N-1)  =     17   (printed by rank 7)

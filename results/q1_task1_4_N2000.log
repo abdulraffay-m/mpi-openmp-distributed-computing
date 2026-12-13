@@ -1,0 +1,315 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 1, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     2000       6.917287       0.000000        122.1
+time 6.917292 s
+RESULT task=1.4 N=2000 p=1 threads=1 time=6.917292
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 0)
+  C(N-1,N-1)  =     -5   (printed by rank 0)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 1, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     2000       7.009195       0.000000        122.1
+time 7.009198 s
+RESULT task=1.4 N=2000 p=1 threads=1 time=7.009198
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 0)
+  C(N-1,N-1)  =     -5   (printed by rank 0)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 1, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     2000       6.721719       0.000000        122.1
+time 6.721722 s
+RESULT task=1.4 N=2000 p=1 threads=1 time=6.721722
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 0)
+  C(N-1,N-1)  =     -5   (printed by rank 0)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 1, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     2000       7.003861       0.000000        122.1
+time 7.003865 s
+RESULT task=1.4 N=2000 p=1 threads=1 time=7.003865
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 0)
+  C(N-1,N-1)  =     -5   (printed by rank 0)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 1, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     2000       6.849644       0.000000        122.1
+time 6.849647 s
+RESULT task=1.4 N=2000 p=1 threads=1 time=6.849647
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 0)
+  C(N-1,N-1)  =     -5   (printed by rank 0)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 2, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     1000       3.653710       0.044353         61.0
+     1     1000       3.641609       0.044204         61.0
+time 3.698187 s
+RESULT task=1.4 N=2000 p=2 threads=1 time=3.698187
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 1)
+  C(N-1,N-1)  =     -5   (printed by rank 1)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 2, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     1000       3.837474       0.089776         61.0
+     1     1000       3.907281       0.034413         61.0
+time 3.941842 s
+RESULT task=1.4 N=2000 p=2 threads=1 time=3.941842
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 1)
+  C(N-1,N-1)  =     -5   (printed by rank 1)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 2, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     1000       3.726502       0.050192         61.0
+     1     1000       3.827128       0.035111         61.0
+time 3.862406 s
+RESULT task=1.4 N=2000 p=2 threads=1 time=3.862406
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 1)
+  C(N-1,N-1)  =     -5   (printed by rank 1)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 2, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     1000       3.783659       0.050981         61.0
+     1     1000       3.753848       0.031061         61.0
+time 3.834811 s
+RESULT task=1.4 N=2000 p=2 threads=1 time=3.834811
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 1)
+  C(N-1,N-1)  =     -5   (printed by rank 1)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 2, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0     1000       3.818496       0.042876         61.0
+     1     1000       3.809626       0.060446         61.0
+time 3.870233 s
+RESULT task=1.4 N=2000 p=2 threads=1 time=3.870233
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 1)
+  C(N-1,N-1)  =     -5   (printed by rank 1)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 4, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      500       2.357015       0.043761         30.5
+     1      500       2.256142       0.110560         30.5
+     2      500       2.192803       0.090667         30.5
+     3      500       2.221047       0.153560         30.5
+time 2.400896 s
+RESULT task=1.4 N=2000 p=4 threads=1 time=2.400896
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 2)
+  C(N-1,N-1)  =     -5   (printed by rank 3)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 4, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      500       2.283192       0.053584         30.5
+     1      500       2.220911       0.100460         30.5
+     2      500       2.182729       0.098832         30.5
+     3      500       2.191605       0.086152         30.5
+time 2.336889 s
+RESULT task=1.4 N=2000 p=4 threads=1 time=2.336889
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 2)
+  C(N-1,N-1)  =     -5   (printed by rank 3)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 4, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      500       2.232522       0.158829         30.5
+     1      500       2.271245       0.089114         30.5
+     2      500       2.358520       0.061720         30.5
+     3      500       2.297585       0.058456         30.5
+time 2.420387 s
+RESULT task=1.4 N=2000 p=4 threads=1 time=2.420387
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 2)
+  C(N-1,N-1)  =     -5   (printed by rank 3)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 4, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      500       2.068412       0.180804         30.5
+     1      500       2.290016       0.078491         30.5
+     2      500       2.228484       0.046509         30.5
+     3      500       2.218876       0.098978         30.5
+time 2.368644 s
+RESULT task=1.4 N=2000 p=4 threads=1 time=2.368644
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 2)
+  C(N-1,N-1)  =     -5   (printed by rank 3)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 4, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      500       2.173466       0.177305         30.5
+     1      500       2.272467       0.126466         30.5
+     2      500       2.312459       0.089041         30.5
+     3      500       2.294179       0.095078         30.5
+time 2.401637 s
+RESULT task=1.4 N=2000 p=4 threads=1 time=2.401637
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 2)
+  C(N-1,N-1)  =     -5   (printed by rank 3)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 8, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      250       1.509662       0.152883         15.3
+     1      250       1.639040       0.072225         15.3
+     2      250       1.594509       0.106603         15.3
+     3      250       1.628638       0.060507         15.3
+     4      250       1.631886       0.077504         15.3
+     5      250       1.610580       0.116482         15.3
+     6      250       1.608255       0.095800         15.3
+     7      250       1.627633       0.077602         15.3
+time 1.727286 s
+RESULT task=1.4 N=2000 p=8 threads=1 time=1.727286
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 4)
+  C(N-1,N-1)  =     -5   (printed by rank 7)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 8, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      250       1.263887       0.281672         15.3
+     1      250       1.324618       0.205378         15.3
+     2      250       1.394077       0.124657         15.3
+     3      250       1.389929       0.157602         15.3
+     4      250       1.432882       0.120129         15.3
+     5      250       1.481712       0.077226         15.3
+     6      250       1.325406       0.204890         15.3
+     7      250       1.330934       0.170465         15.3
+time 1.559090 s
+RESULT task=1.4 N=2000 p=8 threads=1 time=1.559090
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 4)
+  C(N-1,N-1)  =     -5   (printed by rank 7)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 8, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      250       1.279851       0.209742         15.3
+     1      250       1.340255       0.161262         15.3
+     2      250       1.398897       0.133533         15.3
+     3      250       1.437230       0.098149         15.3
+     4      250       1.299985       0.214267         15.3
+     5      250       1.422822       0.122677         15.3
+     6      250       1.346731       0.189485         15.3
+     7      250       1.357672       0.196590         15.3
+time 1.554551 s
+RESULT task=1.4 N=2000 p=8 threads=1 time=1.554551
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 4)
+  C(N-1,N-1)  =     -5   (printed by rank 7)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 8, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      250       1.503074       0.153186         15.3
+     1      250       1.584427       0.079403         15.3
+     2      250       1.500165       0.138645         15.3
+     3      250       1.485469       0.164950         15.3
+     4      250       1.480281       0.144570         15.3
+     5      250       1.466285       0.168320         15.3
+     6      250       1.460805       0.183990         15.3
+     7      250       1.574438       0.082463         15.3
+time 1.663955 s
+RESULT task=1.4 N=2000 p=8 threads=1 time=1.663955
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 4)
+  C(N-1,N-1)  =     -5   (printed by rank 7)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_4 2000
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 2000, p = 8, threads = 1 ===
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0      250       1.464391       0.068595         15.3
+     1      250       1.387789       0.183518         15.3
+     2      250       1.480889       0.107115         15.3
+     3      250       1.390589       0.177026         15.3
+     4      250       1.433445       0.126502         15.3
+     5      250       1.436048       0.148338         15.3
+     6      250       1.376575       0.172268         15.3
+     7      250       1.431927       0.131778         15.3
+time 1.588106 s
+RESULT task=1.4 N=2000 p=8 threads=1 time=1.588106
+Entries of C:
+  C(0,0)      =      5   (printed by rank 0)
+  C(0,1)      =    -10   (printed by rank 0)
+  C(1,0)      =     15   (printed by rank 0)
+  C(N/2,N/2)  =    -12   (printed by rank 4)
+  C(N-1,N-1)  =     -5   (printed by rank 7)

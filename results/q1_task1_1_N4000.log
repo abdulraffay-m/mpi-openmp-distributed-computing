@@ -1,0 +1,80 @@
+### run 1 : env OMP_NUM_THREADS=6 bin/task1_1 4000
+=== Task 1.1: C = A x B, N = 4000, cores used on this node = 6 ===
+
+version        threads    C(0,0)   C(0,1)   C(1,0) C(N/2,N/2) C(N-1,N-1)    time (s)
+serial i-k-j         1        -7        5       20          9         17   51.906162
+OpenMP i-k-j         1        -7        5       20          9         17   51.961722
+OpenMP i-k-j         2        -7        5       20          9         17   30.219417
+OpenMP i-k-j         4        -7        5       20          9         17   16.945987
+OpenMP i-k-j         6        -7        5       20          9         17   13.613273
+
+RESULT task=1.1 version=ikj N=4000 threads=1 time=51.906162
+RESULT task=1.1 version=ikj_omp N=4000 threads=1 time=51.961722
+RESULT task=1.1 version=ikj_omp N=4000 threads=2 time=30.219417
+RESULT task=1.1 version=ikj_omp N=4000 threads=4 time=16.945987
+RESULT task=1.1 version=ikj_omp N=4000 threads=6 time=13.613273
+
+### run 2 : env OMP_NUM_THREADS=6 bin/task1_1 4000
+=== Task 1.1: C = A x B, N = 4000, cores used on this node = 6 ===
+
+version        threads    C(0,0)   C(0,1)   C(1,0) C(N/2,N/2) C(N-1,N-1)    time (s)
+serial i-k-j         1        -7        5       20          9         17   55.907673
+OpenMP i-k-j         1        -7        5       20          9         17   55.599565
+OpenMP i-k-j         2        -7        5       20          9         17   30.927651
+OpenMP i-k-j         4        -7        5       20          9         17   18.002902
+OpenMP i-k-j         6        -7        5       20          9         17   14.512932
+
+RESULT task=1.1 version=ikj N=4000 threads=1 time=55.907673
+RESULT task=1.1 version=ikj_omp N=4000 threads=1 time=55.599565
+RESULT task=1.1 version=ikj_omp N=4000 threads=2 time=30.927651
+RESULT task=1.1 version=ikj_omp N=4000 threads=4 time=18.002902
+RESULT task=1.1 version=ikj_omp N=4000 threads=6 time=14.512932
+
+### run 3 : env OMP_NUM_THREADS=6 bin/task1_1 4000
+=== Task 1.1: C = A x B, N = 4000, cores used on this node = 6 ===
+
+version        threads    C(0,0)   C(0,1)   C(1,0) C(N/2,N/2) C(N-1,N-1)    time (s)
+serial i-k-j         1        -7        5       20          9         17   54.658424
+OpenMP i-k-j         1        -7        5       20          9         17   54.181642
+OpenMP i-k-j         2        -7        5       20          9         17   30.247402
+OpenMP i-k-j         4        -7        5       20          9         17   17.767320
+OpenMP i-k-j         6        -7        5       20          9         17   13.904062
+
+RESULT task=1.1 version=ikj N=4000 threads=1 time=54.658424
+RESULT task=1.1 version=ikj_omp N=4000 threads=1 time=54.181642
+RESULT task=1.1 version=ikj_omp N=4000 threads=2 time=30.247402
+RESULT task=1.1 version=ikj_omp N=4000 threads=4 time=17.767320
+RESULT task=1.1 version=ikj_omp N=4000 threads=6 time=13.904062
+
+### run 4 : env OMP_NUM_THREADS=6 bin/task1_1 4000
+=== Task 1.1: C = A x B, N = 4000, cores used on this node = 6 ===
+
+version        threads    C(0,0)   C(0,1)   C(1,0) C(N/2,N/2) C(N-1,N-1)    time (s)
+serial i-k-j         1        -7        5       20          9         17   54.861373
+OpenMP i-k-j         1        -7        5       20          9         17   53.785987
+OpenMP i-k-j         2        -7        5       20          9         17   30.243101
+OpenMP i-k-j         4        -7        5       20          9         17   17.798085
+OpenMP i-k-j         6        -7        5       20          9         17   13.888540
+
+RESULT task=1.1 version=ikj N=4000 threads=1 time=54.861373
+RESULT task=1.1 version=ikj_omp N=4000 threads=1 time=53.785987
+RESULT task=1.1 version=ikj_omp N=4000 threads=2 time=30.243101
+RESULT task=1.1 version=ikj_omp N=4000 threads=4 time=17.798085
+RESULT task=1.1 version=ikj_omp N=4000 threads=6 time=13.888540
+
+### run 5 : env OMP_NUM_THREADS=6 bin/task1_1 4000
+=== Task 1.1: C = A x B, N = 4000, cores used on this node = 6 ===
+
+version        threads    C(0,0)   C(0,1)   C(1,0) C(N/2,N/2) C(N-1,N-1)    time (s)
+serial i-k-j         1        -7        5       20          9         17   55.543453
+OpenMP i-k-j         1        -7        5       20          9         17   51.399198
+OpenMP i-k-j         2        -7        5       20          9         17   30.018071
+OpenMP i-k-j         4        -7        5       20          9         17   17.519345
+OpenMP i-k-j         6        -7        5       20          9         17   13.409615
+
+RESULT task=1.1 version=ikj N=4000 threads=1 time=55.543453
+RESULT task=1.1 version=ikj_omp N=4000 threads=1 time=51.399198
+RESULT task=1.1 version=ikj_omp N=4000 threads=2 time=30.018071
+RESULT task=1.1 version=ikj_omp N=4000 threads=4 time=17.519345
+RESULT task=1.1 version=ikj_omp N=4000 threads=6 time=13.409615
+

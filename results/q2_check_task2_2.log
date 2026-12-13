@@ -1,0 +1,14 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 3 bin/task2_2 100000
+Warning: Permanently added 'cluster-worker-1.cluster_net,172.19.0.3' (ECDSA) to the list of known hosts.
+=== Task 2.2: Version A (Allgatherv of full H), n = 100000, p = 3, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0     33334     486676     0.162909     0.138077            8533248
+     1     33333     266802     0.104456     0.198361            8533376
+     2     33333     266749     0.094772     0.206578            8533376
+time 0.302886 s   (per step 0.030289 s)
+RESULT task=2.2 n=100000 p=3 threads=1 time=0.302886 per_step=0.030289 bytes_per_step=8533248
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.493896795310   (printed by rank 0)
+  H(12345,7)  = 0.497876802886   (printed by rank 0)
+  H(n-1,15)   = 0.497973641990   (printed by rank 2)

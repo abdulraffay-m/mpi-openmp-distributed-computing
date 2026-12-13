@@ -1,0 +1,41 @@
+### run 1 : env OMP_NUM_THREADS=1 bin/task1_1 8
+=== Task 1.1: C = A x B, N = 8, cores used on this node = 1 ===
+
+serial i-j-k (1 thread), full matrix C:
+    0    6   -8   -2  -11    0    6   -8
+   17  -11    1   -2  -10   17  -11    1
+   -8    0    3   -9   19   -8    0    3
+   -5    4   -2   12    6   -5    4   -2
+    5   -6   -7   12  -14    5   -6   -7
+    1   -9   16   -9    1    1   -9   16
+  -10   16   -3   -2    9  -10   16   -3
+    0    6   -8   -2  -11    0    6   -8
+time 0.000004 s
+
+serial i-k-j (1 thread), full matrix C:
+    0    6   -8   -2  -11    0    6   -8
+   17  -11    1   -2  -10   17  -11    1
+   -8    0    3   -9   19   -8    0    3
+   -5    4   -2   12    6   -5    4   -2
+    5   -6   -7   12  -14    5   -6   -7
+    1   -9   16   -9    1    1   -9   16
+  -10   16   -3   -2    9  -10   16   -3
+    0    6   -8   -2  -11    0    6   -8
+time 0.000001 s
+
+OpenMP i-k-j (1 thread), full matrix C:
+    0    6   -8   -2  -11    0    6   -8
+   17  -11    1   -2  -10   17  -11    1
+   -8    0    3   -9   19   -8    0    3
+   -5    4   -2   12    6   -5    4   -2
+    5   -6   -7   12  -14    5   -6   -7
+    1   -9   16   -9    1    1   -9   16
+  -10   16   -3   -2    9  -10   16   -3
+    0    6   -8   -2  -11    0    6   -8
+time 0.000005 s
+
+
+RESULT task=1.1 version=ijk N=8 threads=1 time=0.000004
+RESULT task=1.1 version=ikj N=8 threads=1 time=0.000001
+RESULT task=1.1 version=ikj_omp N=8 threads=1 time=0.000005
+

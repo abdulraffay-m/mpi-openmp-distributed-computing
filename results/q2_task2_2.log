@@ -1,0 +1,275 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 1, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0   1000000   10160271     2.212827     0.118868                  0
+time 2.331709 s   (per step 0.233171 s)
+RESULT task=2.2 n=1000000 p=1 threads=1 time=2.331709 per_step=0.233171 bytes_per_step=0
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 1, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0   1000000   10160271     2.310509     0.120282                  0
+time 2.430804 s   (per step 0.243080 s)
+RESULT task=2.2 n=1000000 p=1 threads=1 time=2.430804 per_step=0.243080 bytes_per_step=0
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 1, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0   1000000   10160271     2.373838     0.110294                  0
+time 2.484144 s   (per step 0.248414 s)
+RESULT task=2.2 n=1000000 p=1 threads=1 time=2.484144 per_step=0.248414 bytes_per_step=0
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 1, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0   1000000   10160271     2.433069     0.128251                  0
+time 2.561333 s   (per step 0.256133 s)
+RESULT task=2.2 n=1000000 p=1 threads=1 time=2.561333 per_step=0.256133 bytes_per_step=0
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 1, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0   1000000   10160271     2.373313     0.123690                  0
+time 2.497018 s   (per step 0.249702 s)
+RESULT task=2.2 n=1000000 p=1 threads=1 time=2.497018 per_step=0.249702 bytes_per_step=0
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 2, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    500000    6162142     1.569821     0.838477           64000000
+     1    500000    3998129     1.113202     1.256914           64000000
+time 2.408431 s   (per step 0.240843 s)
+RESULT task=2.2 n=1000000 p=2 threads=1 time=2.408431 per_step=0.240843 bytes_per_step=64000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 2, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    500000    6162142     1.490251     0.774486           64000000
+     1    500000    3998129     1.078705     1.151499           64000000
+time 2.264831 s   (per step 0.226483 s)
+RESULT task=2.2 n=1000000 p=2 threads=1 time=2.264831 per_step=0.226483 bytes_per_step=64000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 2, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    500000    6162142     1.661580     0.807849           64000000
+     1    500000    3998129     1.214266     1.206507           64000000
+time 2.469677 s   (per step 0.246968 s)
+RESULT task=2.2 n=1000000 p=2 threads=1 time=2.469677 per_step=0.246968 bytes_per_step=64000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 2, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    500000    6162142     1.586002     0.825828           64000000
+     1    500000    3998129     1.162256     1.219230           64000000
+time 2.411967 s   (per step 0.241197 s)
+RESULT task=2.2 n=1000000 p=2 threads=1 time=2.411967 per_step=0.241197 bytes_per_step=64000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 2, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    500000    6162142     1.698436     0.815104           64000000
+     1    500000    3998129     1.169277     1.313815           64000000
+time 2.513634 s   (per step 0.251363 s)
+RESULT task=2.2 n=1000000 p=2 threads=1 time=2.513634 per_step=0.251363 bytes_per_step=64000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 4, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    250000    4162536     1.229513     1.204083           96000000
+     1    250000    1999606     0.679376     1.694484           96000000
+     2    250000    1999156     0.654305     1.701593           96000000
+     3    250000    1998973     0.645031     1.710849           96000000
+time 2.433780 s   (per step 0.243378 s)
+RESULT task=2.2 n=1000000 p=4 threads=1 time=2.433780 per_step=0.243378 bytes_per_step=96000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 4, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    250000    4162536     1.109415     1.163437           96000000
+     1    250000    1999606     0.671107     1.536322           96000000
+     2    250000    1999156     0.661625     1.565941           96000000
+     3    250000    1998973     0.635028     1.601612           96000000
+time 2.273011 s   (per step 0.227301 s)
+RESULT task=2.2 n=1000000 p=4 threads=1 time=2.273011 per_step=0.227301 bytes_per_step=96000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 4, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    250000    4162536     1.352114     1.200685           96000000
+     1    250000    1999606     0.646711     1.841070           96000000
+     2    250000    1999156     0.669981     1.816835           96000000
+     3    250000    1998973     0.640294     1.852041           96000000
+time 2.552966 s   (per step 0.255297 s)
+RESULT task=2.2 n=1000000 p=4 threads=1 time=2.552966 per_step=0.255297 bytes_per_step=96000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 4, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    250000    4162536     1.143337     1.153899           96000000
+     1    250000    1999606     0.694890     1.525133           96000000
+     2    250000    1999156     0.612350     1.617712           96000000
+     3    250000    1998973     0.612307     1.620661           96000000
+time 2.297436 s   (per step 0.229744 s)
+RESULT task=2.2 n=1000000 p=4 threads=1 time=2.297436 per_step=0.229744 bytes_per_step=96000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 4, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    250000    4162536     1.212600     1.142913           96000000
+     1    250000    1999606     0.679261     1.624778           96000000
+     2    250000    1999156     0.657299     1.635015           96000000
+     3    250000    1998973     0.737498     1.577811           96000000
+time 2.355611 s   (per step 0.235561 s)
+RESULT task=2.2 n=1000000 p=4 threads=1 time=2.355611 per_step=0.235561 bytes_per_step=96000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 8, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    125000    3161820     1.272547     1.740642          112000000
+     1    125000    1000716     0.489121     2.456509          112000000
+     2    125000    1000604     0.480927     2.462526          112000000
+     3    125000     999002     0.487411     2.458987          112000000
+     4    125000     999964     0.451076     2.495488          112000000
+     5    125000     999192     0.472689     2.475728          112000000
+     6    125000     999897     0.505029     2.443428          112000000
+     7    125000     999076     0.496426     2.450354          112000000
+time 3.013386 s   (per step 0.301339 s)
+RESULT task=2.2 n=1000000 p=8 threads=1 time=3.013386 per_step=0.301339 bytes_per_step=112000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 8, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    125000    3161820     1.124280     1.695830          112000000
+     1    125000    1000716     0.402943     2.349863          112000000
+     2    125000    1000604     0.441591     2.312048          112000000
+     3    125000     999002     0.429286     2.326029          112000000
+     4    125000     999964     0.426658     2.327655          112000000
+     5    125000     999192     0.440222     2.316911          112000000
+     6    125000     999897     0.434085     2.323195          112000000
+     7    125000     999076     0.450895     2.306812          112000000
+time 2.820231 s   (per step 0.282023 s)
+RESULT task=2.2 n=1000000 p=8 threads=1 time=2.820231 per_step=0.282023 bytes_per_step=112000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 8, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    125000    3161820     0.994882     1.681959          112000000
+     1    125000    1000716     0.431190     2.201522          112000000
+     2    125000    1000604     0.412950     2.204559          112000000
+     3    125000     999002     0.421530     2.195928          112000000
+     4    125000     999964     0.454126     2.174501          112000000
+     5    125000     999192     0.396125     2.227471          112000000
+     6    125000     999897     0.420043     2.211192          112000000
+     7    125000     999076     0.466123     2.161644          112000000
+time 2.677009 s   (per step 0.267701 s)
+RESULT task=2.2 n=1000000 p=8 threads=1 time=2.677009 per_step=0.267701 bytes_per_step=112000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 8, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    125000    3161820     0.915118     1.714740          112000000
+     1    125000    1000716     0.451606     2.126743          112000000
+     2    125000    1000604     0.418866     2.161485          112000000
+     3    125000     999002     0.429266     2.164974          112000000
+     4    125000     999964     0.422337     2.172445          112000000
+     5    125000     999192     0.428743     2.147307          112000000
+     6    125000     999897     0.458694     2.138184          112000000
+     7    125000     999076     0.392455     2.186651          112000000
+time 2.629977 s   (per step 0.262998 s)
+RESULT task=2.2 n=1000000 p=8 threads=1 time=2.629977 per_step=0.262998 bytes_per_step=112000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_2 1000000
+=== Task 2.2: Version A (Allgatherv of full H), n = 1000000, p = 8, T = 10 ===
+Per process:
+  rank      rows      links     comp (s)     comm (s)    bytes recv/step
+     0    125000    3161820     1.016868     1.634498          112000000
+     1    125000    1000716     0.452172     2.167555          112000000
+     2    125000    1000604     0.435138     2.181183          112000000
+     3    125000     999002     0.462014     2.156390          112000000
+     4    125000     999964     0.441916     2.157949          112000000
+     5    125000     999192     0.387094     2.233073          112000000
+     6    125000     999897     0.378357     2.239608          112000000
+     7    125000     999076     0.428994     2.175878          112000000
+time 2.651471 s   (per step 0.265147 s)
+RESULT task=2.2 n=1000000 p=8 threads=1 time=2.651471 per_step=0.265147 bytes_per_step=112000000
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)

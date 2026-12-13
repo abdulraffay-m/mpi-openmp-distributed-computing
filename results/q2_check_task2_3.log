@@ -1,0 +1,25 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 3 bin/task2_3 100000
+=== Task 2.3: Version B (halo exchange), n = 100000, p = 3, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0     33334     0.100277     0.001473       0.000682
+     1     33333     0.070188     0.021328       0.018476
+     2     33333     0.081289     0.010291       0.008675
+time 0.101876 s   (per step 0.010188 s)
+RESULT task=2.3 mode=overlap n=100000 p=3 threads=1 time=0.101876 per_step=0.010188 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.493896795310   (printed by rank 0)
+  H(12345,7)  = 0.497876802886   (printed by rank 0)
+  H(n-1,15)   = 0.497973641990   (printed by rank 2)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0     33334     0.107414     0.001600       0.000783
+     1     33333     0.067685     0.042112       0.040907
+     2     33333     0.075883     0.034034       0.033137
+time 0.109977 s   (per step 0.010998 s)
+RESULT task=2.3 mode=nooverlap n=100000 p=3 threads=1 time=0.109977 per_step=0.010998 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.493896795310   (printed by rank 0)
+  H(12345,7)  = 0.497876802886   (printed by rank 0)
+  H(n-1,15)   = 0.497973641990   (printed by rank 2)

@@ -1,0 +1,22 @@
+### run 1 : env OMP_NUM_THREADS=6 bin/task2_1 100000
+=== Task 2.1: CSR step with OpenMP, n = 100000, links = 1020227, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.493896795310   0.497876802886   0.497973641990    0.266983   0.026698
+OpenMP static            6    0.493896795310   0.497876802886   0.497973641990    0.155051   0.015505
+OpenMP dynamic,64        6    0.493896795310   0.497876802886   0.497973641990    0.076670   0.007667
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0           353336             266158
+       1           133340             172025
+       2           133380             116845
+       3           133429             172108
+       4           133749             167666
+       5           132993             125425
+  max / average : static 2.08, dynamic 1.57  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=100000 threads=1 time=0.266983 per_step=0.026698
+RESULT task=2.1 version=static n=100000 threads=6 time=0.155051 per_step=0.015505
+RESULT task=2.1 version=dynamic64 n=100000 threads=6 time=0.076670 per_step=0.007667
+

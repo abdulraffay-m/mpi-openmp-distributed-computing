@@ -1,0 +1,127 @@
+ task=1.1 version=ijk N=1000 threads=1                                                     best_time=1.564365
+ task=1.1 version=ijk N=2000 threads=1                                                     best_time=71.312969
+ task=1.1 version=ijk N=8 threads=1                                                        best_time=0.000004
+ task=1.1 version=ikj N=1000 threads=1                                                     best_time=0.609972
+ task=1.1 version=ikj N=2000 threads=1                                                     best_time=6.679102
+ task=1.1 version=ikj N=4000 threads=1                                                     best_time=51.906162
+ task=1.1 version=ikj N=8 threads=1                                                        best_time=0.000001
+ task=1.1 version=ikj_omp N=1000 threads=1                                                 best_time=0.588153
+ task=1.1 version=ikj_omp N=1000 threads=2                                                 best_time=0.327931
+ task=1.1 version=ikj_omp N=1000 threads=4                                                 best_time=0.225453
+ task=1.1 version=ikj_omp N=1000 threads=6                                                 best_time=0.141014
+ task=1.1 version=ikj_omp N=2000 threads=1                                                 best_time=6.406848
+ task=1.1 version=ikj_omp N=2000 threads=2                                                 best_time=3.553738
+ task=1.1 version=ikj_omp N=2000 threads=4                                                 best_time=1.990735
+ task=1.1 version=ikj_omp N=2000 threads=6                                                 best_time=1.405625
+ task=1.1 version=ikj_omp N=4000 threads=1                                                 best_time=51.399198
+ task=1.1 version=ikj_omp N=4000 threads=2                                                 best_time=30.018071
+ task=1.1 version=ikj_omp N=4000 threads=4                                                 best_time=16.945987
+ task=1.1 version=ikj_omp N=4000 threads=6                                                 best_time=13.409615
+ task=1.1 version=ikj_omp N=8 threads=1                                                    best_time=0.000005
+ task=1.2 N=2000 p=1 threads=1                                                             best_time=6.761325
+ task=1.2 N=2000 p=2 threads=1                                                             best_time=3.673394
+ task=1.2 N=2000 p=4 threads=1                                                             best_time=2.256777
+ task=1.2 N=2000 p=8 threads=1                                                             best_time=2.089881
+ task=1.2 N=4000 p=1 threads=1                                                             best_time=53.463247
+ task=1.2 N=4000 p=2 threads=1                                                             best_time=30.797937
+ task=1.2 N=4000 p=4 threads=1                                                             best_time=18.881183
+ task=1.2 N=4000 p=8 threads=1                                                             best_time=17.768955
+ task=1.2 N=8 p=1 threads=1                                                                best_time=0.000018
+ task=1.2 N=8 p=2 threads=1                                                                best_time=0.000161
+ task=1.2 N=8 p=3 threads=1                                                                best_time=0.000154
+ task=1.3 N=2000 p=1 threads=1                                                             best_time=6.594651
+ task=1.3 N=2000 p=2 threads=1                                                             best_time=3.826422
+ task=1.3 N=2000 p=4 threads=1                                                             best_time=2.243661
+ task=1.3 N=2000 p=8 threads=1                                                             best_time=1.669879
+ task=1.3 N=4000 p=1 threads=1                                                             best_time=51.349394
+ task=1.3 N=4000 p=2 threads=1                                                             best_time=29.477725
+ task=1.3 N=4000 p=4 threads=1                                                             best_time=17.574564
+ task=1.3 N=4000 p=8 threads=1                                                             best_time=15.561056
+ task=1.3 N=8 p=1 threads=1                                                                best_time=0.000001
+ task=1.3 N=8 p=2 threads=1                                                                best_time=0.002286
+ task=1.3 N=8 p=3 threads=1                                                                best_time=0.000672
+ task=1.4 N=2000 p=1 threads=1                                                             best_time=6.721722
+ task=1.4 N=2000 p=2 threads=1                                                             best_time=3.698187
+ task=1.4 N=2000 p=4 threads=1                                                             best_time=2.336889
+ task=1.4 N=2000 p=8 threads=1                                                             best_time=1.554551
+ task=1.4 N=4000 p=1 threads=1                                                             best_time=52.582624
+ task=1.4 N=4000 p=2 threads=1                                                             best_time=29.769944
+ task=1.4 N=4000 p=2 threads=6                                                             best_time=12.723576
+ task=1.4 N=4000 p=4 threads=1                                                             best_time=17.946532
+ task=1.4 N=4000 p=8 threads=1                                                             best_time=14.897331
+ task=1.4 N=8 p=1 threads=1                                                                best_time=0.005028
+ task=1.4 N=8 p=2 threads=1                                                                best_time=0.004713
+ task=1.4 N=8 p=3 threads=1                                                                best_time=0.000571
+ task=2.1 version=dynamic64 n=100000 threads=6                                             best_time=0.076670
+ task=2.1 version=dynamic64 n=1000000 threads=1                                            best_time=1.756528
+ task=2.1 version=dynamic64 n=1000000 threads=2                                            best_time=1.065971
+ task=2.1 version=dynamic64 n=1000000 threads=4                                            best_time=0.655677
+ task=2.1 version=dynamic64 n=1000000 threads=6                                            best_time=0.485467
+ task=2.1 version=serial n=100000 threads=1                                                best_time=0.266983
+ task=2.1 version=serial n=1000000 threads=1                                               best_time=2.365723
+ task=2.1 version=static n=100000 threads=6                                                best_time=0.155051
+ task=2.1 version=static n=1000000 threads=1                                               best_time=2.327648
+ task=2.1 version=static n=1000000 threads=2                                               best_time=1.439336
+ task=2.1 version=static n=1000000 threads=4                                               best_time=0.963658
+ task=2.1 version=static n=1000000 threads=6                                               best_time=0.884799
+ task=2.2 n=100000 p=3 threads=1 bytes_per_step=8533248                                    best_time=0.302886
+ task=2.2 n=1000000 p=1 threads=1 bytes_per_step=0                                         best_time=2.331709
+ task=2.2 n=1000000 p=2 threads=1 bytes_per_step=64000000                                  best_time=2.264831
+ task=2.2 n=1000000 p=4 threads=1 bytes_per_step=96000000                                  best_time=2.273011
+ task=2.2 n=1000000 p=8 threads=1 bytes_per_step=112000000                                 best_time=2.629977
+ task=2.3 mode=nooverlap n=100000 p=3 threads=1 bytes_per_step=32768                       best_time=0.109977
+ task=2.3 mode=nooverlap n=1000000 p=1 threads=1 bytes_per_step=32768                      best_time=1.680977
+ task=2.3 mode=nooverlap n=1000000 p=2 threads=1 bytes_per_step=32768                      best_time=1.060890
+ task=2.3 mode=nooverlap n=1000000 p=4 threads=1 bytes_per_step=32768                      best_time=0.727248
+ task=2.3 mode=nooverlap n=1000000 p=8 threads=1 bytes_per_step=32768                      best_time=0.572322
+ task=2.3 mode=overlap n=100000 p=3 threads=1 bytes_per_step=32768                         best_time=0.101876
+ task=2.3 mode=overlap n=1000000 p=1 threads=1 bytes_per_step=32768                        best_time=1.714544
+ task=2.3 mode=overlap n=1000000 p=2 threads=1 bytes_per_step=32768                        best_time=1.086749
+ task=2.3 mode=overlap n=1000000 p=4 threads=1 bytes_per_step=32768                        best_time=0.789160
+ task=2.3 mode=overlap n=1000000 p=8 threads=1 bytes_per_step=32768                        best_time=0.581031
+ task=2.4 blocks=links n=100000 p=3 threads=1                                              best_time=0.087061
+ task=2.4 blocks=links n=1000000 p=2 threads=6                                             best_time=0.411073
+ task=2.4 blocks=links n=1000000 p=4 threads=1                                             best_time=0.588715
+ task=2.4 blocks=links n=1000000 p=8 threads=1                                             best_time=0.422321
+ task=2.4 blocks=rows n=100000 p=3 threads=1                                               best_time=0.105136
+ task=2.4 blocks=rows n=1000000 p=2 threads=6                                              best_time=0.425869
+ task=2.4 blocks=rows n=1000000 p=4 threads=1                                              best_time=0.759948
+ task=2.4 blocks=rows n=1000000 p=8 threads=1                                              best_time=0.545833
+ task=3.1 method=allreduce m=1024 p=1 threads=1                                            best_time=12.767171
+ task=3.1 method=allreduce m=1024 p=2 threads=1                                            best_time=8.174685
+ task=3.1 method=allreduce m=1024 p=4 threads=1                                            best_time=6.445658
+ task=3.1 method=allreduce m=1024 p=8 threads=1                                            best_time=5.565830
+ task=3.1 method=allreduce m=512 p=1 threads=1                                             best_time=3.240141
+ task=3.1 method=allreduce m=512 p=2 threads=1                                             best_time=2.090265
+ task=3.1 method=allreduce m=512 p=3 threads=1                                             best_time=1.866042
+ task=3.1 method=allreduce m=512 p=4 threads=1                                             best_time=1.656660
+ task=3.1 method=reduce_bcast m=1024 p=1 threads=1                                         best_time=12.639922
+ task=3.1 method=reduce_bcast m=1024 p=2 threads=1                                         best_time=8.748296
+ task=3.1 method=reduce_bcast m=1024 p=4 threads=1                                         best_time=7.521222
+ task=3.1 method=reduce_bcast m=1024 p=8 threads=1                                         best_time=6.594134
+ task=3.1 method=reduce_bcast m=512 p=1 threads=1                                          best_time=3.702277
+ task=3.1 method=reduce_bcast m=512 p=2 threads=1                                          best_time=2.330370
+ task=3.1 method=reduce_bcast m=512 p=3 threads=1                                          best_time=1.974746
+ task=3.1 method=reduce_bcast m=512 p=4 threads=1                                          best_time=1.858713
+ task=3.2 method=ring m=512 p=2 threads=1                                                  best_time=2.328251
+ task=3.2 method=ring m=512 p=3 threads=1                                                  best_time=1.764176
+ task=3.2 method=ring m=512 p=4 threads=1                                                  best_time=1.553015
+ task=3.2 method=ring m=512 p=8 threads=1                                                  best_time=1.116633
+ task=3.3 method=ring m=1024 p=1 threads=1 cores=1                                         best_time=13.001667
+ task=3.3 method=ring m=1024 p=1 threads=6 cores=6                                         best_time=4.075532
+ task=3.3 method=ring m=1024 p=2 threads=1 cores=2                                         best_time=8.583287
+ task=3.3 method=ring m=1024 p=2 threads=6 cores=12                                        best_time=3.177950
+ task=3.3 method=ring m=1024 p=4 threads=1 cores=4                                         best_time=6.042847
+ task=3.3 method=ring m=1024 p=8 threads=1 cores=8                                         best_time=4.641629
+RESULT task=3.2 bench=1 KB p=2 ring=0.00005753 allreduce=0.00003966 reduce_bcast=0.00005464
+RESULT task=3.2 bench=1 KB p=3 ring=0.00014567 allreduce=0.00004285 reduce_bcast=0.00006761
+RESULT task=3.2 bench=1 KB p=4 ring=0.00027408 allreduce=0.00004411 reduce_bcast=0.00005634
+RESULT task=3.2 bench=1 KB p=8 ring=0.00062287 allreduce=0.00004881 reduce_bcast=0.00006714
+RESULT task=3.2 bench=1 MB p=2 ring=0.00160312 allreduce=0.00179934 reduce_bcast=0.00310946
+RESULT task=3.2 bench=1 MB p=3 ring=0.00228539 allreduce=0.00465312 reduce_bcast=0.00445662
+RESULT task=3.2 bench=1 MB p=4 ring=0.00368293 allreduce=0.00454101 reduce_bcast=0.00924255
+RESULT task=3.2 bench=1 MB p=8 ring=0.00522488 allreduce=0.00566438 reduce_bcast=0.01106530
+RESULT task=3.2 bench=64 MB p=2 ring=0.11013468 allreduce=0.09663280 reduce_bcast=0.19426290
+RESULT task=3.2 bench=64 MB p=3 ring=0.16703836 allreduce=0.36920317 reduce_bcast=0.35429978
+RESULT task=3.2 bench=64 MB p=4 ring=0.17208091 allreduce=0.30888653 reduce_bcast=0.49183504
+RESULT task=3.2 bench=64 MB p=8 ring=0.25069976 allreduce=0.49681679 reduce_bcast=0.77576613

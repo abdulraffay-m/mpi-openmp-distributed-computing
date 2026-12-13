@@ -1,0 +1,320 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 4, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    250000    4162536     0.838790     0.003627
+     1    250000    1999606     0.580251     0.162326
+     2    250000    1999156     0.483608     0.190608
+     3    250000    1998973     0.537853     0.204669
+  load imbalance (max comp / average comp) = 1.375
+time 0.842514 s   (per step 0.084251 s)
+RESULT task=2.4 blocks=rows n=1000000 p=4 threads=1 time=0.842514 per_step=0.084251
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     85513    2540071     0.488734     0.072302
+     1    279108    2540071     0.578419     0.030370
+     2    317706    2540063     0.648184     0.002304
+     3    317673    2540066     0.579159     0.024707
+  load imbalance (max comp / average comp) = 1.130
+time 0.650583 s   (per step 0.065058 s)
+RESULT task=2.4 blocks=links n=1000000 p=4 threads=1 time=0.650583 per_step=0.065058
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 4, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    250000    4162536     0.862639     0.003888
+     1    250000    1999606     0.494957     0.291035
+     2    250000    1999156     0.509357     0.174542
+     3    250000    1998973     0.491397     0.294506
+  load imbalance (max comp / average comp) = 1.463
+time 0.866611 s   (per step 0.086661 s)
+RESULT task=2.4 blocks=rows n=1000000 p=4 threads=1 time=0.866611 per_step=0.086661
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     85513    2540071     0.389076     0.180609
+     1    279108    2540071     0.598071     0.002525
+     2    317706    2540063     0.596587     0.002508
+     3    317673    2540066     0.625929     0.001974
+  load imbalance (max comp / average comp) = 1.133
+time 0.628028 s   (per step 0.062803 s)
+RESULT task=2.4 blocks=links n=1000000 p=4 threads=1 time=0.628028 per_step=0.062803
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 4, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    250000    4162536     0.756189     0.003646
+     1    250000    1999606     0.503878     0.191189
+     2    250000    1999156     0.454497     0.175202
+     3    250000    1998973     0.527670     0.167324
+  load imbalance (max comp / average comp) = 1.349
+time 0.759948 s   (per step 0.075995 s)
+RESULT task=2.4 blocks=rows n=1000000 p=4 threads=1 time=0.759948 per_step=0.075995
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     85513    2540071     0.484413     0.069403
+     1    279108    2540071     0.585643     0.002139
+     2    317706    2540063     0.583144     0.002410
+     3    317673    2540066     0.586454     0.002099
+  load imbalance (max comp / average comp) = 1.047
+time 0.588715 s   (per step 0.058871 s)
+RESULT task=2.4 blocks=links n=1000000 p=4 threads=1 time=0.588715 per_step=0.058871
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 4, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    250000    4162536     0.810073     0.003533
+     1    250000    1999606     0.488744     0.252696
+     2    250000    1999156     0.513156     0.164760
+     3    250000    1998973     0.535456     0.205901
+  load imbalance (max comp / average comp) = 1.380
+time 0.813738 s   (per step 0.081374 s)
+RESULT task=2.4 blocks=rows n=1000000 p=4 threads=1 time=0.813738 per_step=0.081374
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     85513    2540071     0.411316     0.200090
+     1    279108    2540071     0.657813     0.001799
+     2    317706    2540063     0.638774     0.002007
+     3    317673    2540066     0.672294     0.002004
+  load imbalance (max comp / average comp) = 1.130
+time 0.674391 s   (per step 0.067439 s)
+RESULT task=2.4 blocks=links n=1000000 p=4 threads=1 time=0.674391 per_step=0.067439
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 4, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    250000    4162536     0.850082     0.026122
+     1    250000    1999606     0.550704     0.269638
+     2    250000    1999156     0.536407     0.195144
+     3    250000    1998973     0.549412     0.270865
+  load imbalance (max comp / average comp) = 1.367
+time 0.876324 s   (per step 0.087632 s)
+RESULT task=2.4 blocks=rows n=1000000 p=4 threads=1 time=0.876324 per_step=0.087632
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     85513    2540071     0.449690     0.167175
+     1    279108    2540071     0.512749     0.062762
+     2    317706    2540063     0.615603     0.024357
+     3    317673    2540066     0.680719     0.002080
+  load imbalance (max comp / average comp) = 1.205
+time 0.682904 s   (per step 0.068290 s)
+RESULT task=2.4 blocks=links n=1000000 p=4 threads=1 time=0.682904 per_step=0.068290
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 8, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    125000    3161820     0.611234     0.003151
+     1    125000    1000716     0.320717     0.238456
+     2    125000    1000604     0.337097     0.167350
+     3    125000     999002     0.328108     0.106861
+     4    125000     999964     0.332656     0.036476
+     5    125000     999192     0.325530     0.109246
+     6    125000     999897     0.339599     0.164735
+     7    125000     999076     0.331233     0.227866
+  load imbalance (max comp / average comp) = 1.671
+time 0.614493 s   (per step 0.061449 s)
+RESULT task=2.4 blocks=rows n=1000000 p=8 threads=1 time=0.614493 per_step=0.061449
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     42595    1270087     0.303658     0.023725
+     1     42918    1269984     0.278190     0.046301
+     2    120501    1270034     0.356851     0.008877
+     3    158607    1270037     0.400677     0.003639
+     4    158932    1270028     0.439204     0.002224
+     5    158774    1270035     0.402987     0.002230
+     6    158760    1270042     0.393442     0.002004
+     7    158913    1270024     0.363265     0.003262
+  load imbalance (max comp / average comp) = 1.196
+time 0.441538 s   (per step 0.044154 s)
+RESULT task=2.4 blocks=links n=1000000 p=8 threads=1 time=0.441538 per_step=0.044154
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 8, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    125000    3161820     0.595965     0.003515
+     1    125000    1000716     0.320524     0.210142
+     2    125000    1000604     0.315798     0.149100
+     3    125000     999002     0.341033     0.059489
+     4    125000     999964     0.353885     0.013262
+     5    125000     999192     0.353166     0.047233
+     6    125000     999897     0.362692     0.102051
+     7    125000     999076     0.337689     0.192919
+  load imbalance (max comp / average comp) = 1.600
+time 0.599637 s   (per step 0.059964 s)
+RESULT task=2.4 blocks=rows n=1000000 p=8 threads=1 time=0.599637 per_step=0.059964
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     42595    1270087     0.285483     0.095190
+     1     42918    1269984     0.248813     0.104381
+     2    120501    1270034     0.386131     0.002451
+     3    158607    1270037     0.400001     0.002326
+     4    158932    1270028     0.420371     0.002970
+     5    158774    1270035     0.412312     0.007159
+     6    158760    1270042     0.454139     0.002385
+     7    158913    1270024     0.402112     0.018116
+  load imbalance (max comp / average comp) = 1.207
+time 0.456646 s   (per step 0.045665 s)
+RESULT task=2.4 blocks=links n=1000000 p=8 threads=1 time=0.456646 per_step=0.045665
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 8, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    125000    3161820     0.591264     0.003419
+     1    125000    1000716     0.317801     0.207656
+     2    125000    1000604     0.330690     0.126884
+     3    125000     999002     0.346270     0.053966
+     4    125000     999964     0.363484     0.006199
+     5    125000     999192     0.342895     0.057163
+     6    125000     999897     0.345833     0.111593
+     7    125000     999076     0.343942     0.181417
+  load imbalance (max comp / average comp) = 1.586
+time 0.594777 s   (per step 0.059478 s)
+RESULT task=2.4 blocks=rows n=1000000 p=8 threads=1 time=0.594777 per_step=0.059478
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     42595    1270087     0.262818     0.108021
+     1     42918    1269984     0.187940     0.175941
+     2    120501    1270034     0.399060     0.001988
+     3    158607    1270037     0.416287     0.002158
+     4    158932    1270028     0.355139     0.040820
+     5    158774    1270035     0.356649     0.053034
+     6    158760    1270042     0.445056     0.001920
+     7    158913    1270024     0.379845     0.031252
+  load imbalance (max comp / average comp) = 1.270
+time 0.447053 s   (per step 0.044705 s)
+RESULT task=2.4 blocks=links n=1000000 p=8 threads=1 time=0.447053 per_step=0.044705
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 8, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    125000    3161820     0.542331     0.003420
+     1    125000    1000716     0.350455     0.157263
+     2    125000    1000604     0.337168     0.132052
+     3    125000     999002     0.324764     0.105275
+     4    125000     999964     0.311521     0.072543
+     5    125000     999192     0.335803     0.094042
+     6    125000     999897     0.358524     0.110599
+     7    125000     999076     0.332572     0.175090
+  load imbalance (max comp / average comp) = 1.500
+time 0.545833 s   (per step 0.054583 s)
+RESULT task=2.4 blocks=rows n=1000000 p=8 threads=1 time=0.545833 per_step=0.054583
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     42595    1270087     0.225540     0.131361
+     1     42918    1269984     0.300189     0.061431
+     2    120501    1270034     0.347559     0.050354
+     3    158607    1270037     0.420123     0.002108
+     4    158932    1270028     0.417620     0.002244
+     5    158774    1270035     0.418049     0.002043
+     6    158760    1270042     0.354579     0.032622
+     7    158913    1270024     0.392700     0.002583
+  load imbalance (max comp / average comp) = 1.168
+time 0.422321 s   (per step 0.042232 s)
+RESULT task=2.4 blocks=links n=1000000 p=8 threads=1 time=0.422321 per_step=0.042232
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_4 1000000
+=== Task 2.4: balanced Version B + OpenMP, n = 1000000, p = 8, threads = 1, T = 10 ===
+--- blocks with equal ROWS ---
+  rank      rows      links     comp (s)     comm (s)
+     0    125000    3161820     0.583314     0.016561
+     1    125000    1000716     0.349067     0.202561
+     2    125000    1000604     0.293106     0.190593
+     3    125000     999002     0.340744     0.071239
+     4    125000     999964     0.307127     0.045954
+     5    125000     999192     0.352504     0.059323
+     6    125000     999897     0.317109     0.166488
+     7    125000     999076     0.341056     0.210516
+  load imbalance (max comp / average comp) = 1.618
+time 0.599983 s   (per step 0.059998 s)
+RESULT task=2.4 blocks=rows n=1000000 p=8 threads=1 time=0.599983 per_step=0.059998
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- blocks with equal LINKS ---
+  rank      rows      links     comp (s)     comm (s)
+     0     42595    1270087     0.232175     0.160541
+     1     42918    1269984     0.296103     0.076591
+     2    120501    1270034     0.385699     0.026444
+     3    158607    1270037     0.446664     0.002479
+     4    158932    1270028     0.402169     0.010438
+     5    158774    1270035     0.386149     0.002175
+     6    158760    1270042     0.410906     0.002315
+     7    158913    1270024     0.418066     0.002192
+  load imbalance (max comp / average comp) = 1.200
+time 0.449298 s   (per step 0.044930 s)
+RESULT task=2.4 blocks=links n=1000000 p=8 threads=1 time=0.449298 per_step=0.044930
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)

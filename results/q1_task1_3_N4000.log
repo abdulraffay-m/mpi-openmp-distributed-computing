@@ -1,0 +1,315 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 1 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    56.678229     0.000000        488.3
+time 56.678266 s
+RESULT task=1.3 N=4000 p=1 threads=1 time=56.678266
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 1 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    56.796777     0.000000        488.3
+time 56.796780 s
+RESULT task=1.3 N=4000 p=1 threads=1 time=56.796780
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 1 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    53.105939     0.000000        488.3
+time 53.105942 s
+RESULT task=1.3 N=4000 p=1 threads=1 time=53.105942
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 1 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    51.427039     0.000000        488.3
+time 51.427044 s
+RESULT task=1.3 N=4000 p=1 threads=1 time=51.427044
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 1 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     4000    51.349391     0.000000        488.3
+time 51.349394 s
+RESULT task=1.3 N=4000 p=1 threads=1 time=51.349394
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 0)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 2 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    29.576479     0.240134        244.1
+     1     2000    29.460510     0.409849        244.1
+time 29.870464 s
+RESULT task=1.3 N=4000 p=2 threads=1 time=29.870464
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 2 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    29.865126     0.273629        244.1
+     1     2000    29.518338     0.559482        244.1
+time 30.138895 s
+RESULT task=1.3 N=4000 p=2 threads=1 time=30.138895
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 2 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    29.622106     0.425493        244.1
+     1     2000    29.587080     0.261779        244.1
+time 30.047722 s
+RESULT task=1.3 N=4000 p=2 threads=1 time=30.047722
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 2 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    29.396862     0.434703        244.1
+     1     2000    29.672529     0.272002        244.1
+time 29.944658 s
+RESULT task=1.3 N=4000 p=2 threads=1 time=29.944658
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 2 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     2000    29.227933     0.249668        244.1
+     1     2000    29.125923     0.288817        244.1
+time 29.477725 s
+RESULT task=1.3 N=4000 p=2 threads=1 time=29.477725
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 1)
+  C(N-1,N-1)  =     17   (printed by rank 1)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 4 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    17.144933     0.623986        122.1
+     1     1000    17.270505     0.599574        122.1
+     2     1000    17.576150     0.310822        122.1
+     3     1000    17.526249     0.392415        122.1
+time 17.918818 s
+RESULT task=1.3 N=4000 p=4 threads=1 time=17.918818
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 4 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    17.273793     0.285304        122.1
+     1     1000    16.944916     0.422931        122.1
+     2     1000    17.371312     0.361282        122.1
+     3     1000    17.394491     0.253674        122.1
+time 17.732744 s
+RESULT task=1.3 N=4000 p=4 threads=1 time=17.732744
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 4 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    17.086007     0.461568        122.1
+     1     1000    17.102842     0.471582        122.1
+     2     1000    17.169966     0.355746        122.1
+     3     1000    17.091824     0.420720        122.1
+time 17.574564 s
+RESULT task=1.3 N=4000 p=4 threads=1 time=17.574564
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 4 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    17.265431     0.329926        122.1
+     1     1000    17.221214     0.469224        122.1
+     2     1000    17.292415     0.376058        122.1
+     3     1000    17.126136     0.409290        122.1
+time 17.690645 s
+RESULT task=1.3 N=4000 p=4 threads=1 time=17.690645
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 4 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0     1000    17.083444     0.473190        122.1
+     1     1000    16.979338     0.607387        122.1
+     2     1000    17.037952     0.608135        122.1
+     3     1000    17.514093     0.206425        122.1
+time 17.720711 s
+RESULT task=1.3 N=4000 p=4 threads=1 time=17.720711
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 2)
+  C(N-1,N-1)  =     17   (printed by rank 3)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 8 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    15.109339     0.428786         61.0
+     1      500    15.108085     0.434707         61.0
+     2      500    15.005358     0.516448         61.0
+     3      500    15.235185     0.307497         61.0
+     4      500    15.136457     0.390052         61.0
+     5      500    14.869934     0.625823         61.0
+     6      500    15.195099     0.370558         61.0
+     7      500    15.138025     0.369527         61.0
+time 15.565807 s
+RESULT task=1.3 N=4000 p=8 threads=1 time=15.565807
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+  C(N-1,N-1)  =     17   (printed by rank 7)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 8 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    15.231435     0.311490         61.0
+     1      500    15.183877     0.347402         61.0
+     2      500    14.958388     0.554843         61.0
+     3      500    15.181060     0.376387         61.0
+     4      500    15.293520     0.267426         61.0
+     5      500    15.001809     0.536992         61.0
+     6      500    15.119116     0.417976         61.0
+     7      500    14.971637     0.576182         61.0
+time 15.561056 s
+RESULT task=1.3 N=4000 p=8 threads=1 time=15.561056
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+  C(N-1,N-1)  =     17   (printed by rank 7)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 8 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    15.728535     0.252888         61.0
+     1      500    15.413965     0.523015         61.0
+     2      500    15.510398     0.459217         61.0
+     3      500    15.695573     0.288768         61.0
+     4      500    15.574089     0.378731         61.0
+     5      500    15.461898     0.506238         61.0
+     6      500    15.547339     0.420308         61.0
+     7      500    15.323993     0.625434         61.0
+time 15.984485 s
+RESULT task=1.3 N=4000 p=8 threads=1 time=15.984485
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(N-1,N-1)  =     17   (printed by rank 7)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 8 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    16.486857     0.789305         61.0
+     1      500    16.733864     0.633451         61.0
+     2      500    16.593131     0.689551         61.0
+     3      500    16.219393     1.077121         61.0
+     4      500    16.836214     0.354239         61.0
+     5      500    16.420709     0.801400         61.0
+     6      500    16.424535     0.830267         61.0
+     7      500    16.508188     0.750887         61.0
+time 17.367568 s
+RESULT task=1.3 N=4000 p=8 threads=1 time=17.367568
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+  C(N-1,N-1)  =     17   (printed by rank 7)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task1_3 4000
+=== Task 1.3: Version B (blocking ring, even/odd Send/Recv), N = 4000, p = 8 ===
+Per process:
+  rank     rows     comp (s)     comm (s) memory (MiB)
+     0      500    16.842346     0.461419         61.0
+     1      500    16.726578     0.539176         61.0
+     2      500    16.855731     0.466036         61.0
+     3      500    16.880477     0.419093         61.0
+     4      500    16.941325     0.336876         61.0
+     5      500    16.990694     0.321276         61.0
+     6      500    16.850608     0.458582         61.0
+     7      500    16.868189     0.444521         61.0
+time 17.321960 s
+RESULT task=1.3 N=4000 p=8 threads=1 time=17.321960
+Entries of C:
+  C(0,0)      =     -7   (printed by rank 0)
+  C(0,1)      =      5   (printed by rank 0)
+  C(1,0)      =     20   (printed by rank 0)
+  C(N/2,N/2)  =      9   (printed by rank 4)
+  C(N-1,N-1)  =     17   (printed by rank 7)

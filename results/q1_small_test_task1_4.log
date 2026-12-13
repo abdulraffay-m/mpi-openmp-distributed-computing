@@ -1,0 +1,69 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task1_4 8
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 8, p = 1, threads = 1 ===
+Full matrix C (gathered on rank 0 for checking):
+    0    6   -8   -2  -11    0    6   -8
+   17  -11    1   -2  -10   17  -11    1
+   -8    0    3   -9   19   -8    0    3
+   -5    4   -2   12    6   -5    4   -2
+    5   -6   -7   12  -14    5   -6   -7
+    1   -9   16   -9    1    1   -9   16
+  -10   16   -3   -2    9  -10   16   -3
+    0    6   -8   -2  -11    0    6   -8
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0        8       0.005027       0.000000          0.0
+time 0.005028 s
+RESULT task=1.4 N=8 p=1 threads=1 time=0.005028
+Entries of C:
+  C(0,0)      =      0   (printed by rank 0)
+  C(0,1)      =      6   (printed by rank 0)
+  C(1,0)      =     17   (printed by rank 0)
+  C(N/2,N/2)  =    -14   (printed by rank 0)
+  C(N-1,N-1)  =     -8   (printed by rank 0)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task1_4 8
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 8, p = 2, threads = 1 ===
+Full matrix C (gathered on rank 0 for checking):
+    0    6   -8   -2  -11    0    6   -8
+   17  -11    1   -2  -10   17  -11    1
+   -8    0    3   -9   19   -8    0    3
+   -5    4   -2   12    6   -5    4   -2
+    5   -6   -7   12  -14    5   -6   -7
+    1   -9   16   -9    1    1   -9   16
+  -10   16   -3   -2    9  -10   16   -3
+    0    6   -8   -2  -11    0    6   -8
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0        4       0.000009       0.004670          0.0
+     1        4       0.000008       0.004604          0.0
+time 0.004713 s
+RESULT task=1.4 N=8 p=2 threads=1 time=0.004713
+Entries of C:
+  C(0,0)      =      0   (printed by rank 0)
+  C(0,1)      =      6   (printed by rank 0)
+  C(1,0)      =     17   (printed by rank 0)
+  C(N/2,N/2)  =    -14   (printed by rank 1)
+  C(N-1,N-1)  =     -8   (printed by rank 1)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 3 bin/task1_4 8
+=== Task 1.4: Version C (non-blocking ring + OpenMP), N = 8, p = 3, threads = 1 ===
+Full matrix C (gathered on rank 0 for checking):
+    0    6   -8   -2  -11    0    6   -8
+   17  -11    1   -2  -10   17  -11    1
+   -8    0    3   -9   19   -8    0    3
+   -5    4   -2   12    6   -5    4   -2
+    5   -6   -7   12  -14    5   -6   -7
+    1   -9   16   -9    1    1   -9   16
+  -10   16   -3   -2    9  -10   16   -3
+    0    6   -8   -2  -11    0    6   -8
+Per process:
+  rank     rows   multiply (s)    waiting (s) memory (MiB)
+     0        3       0.000013       0.000490          0.0
+     1        3       0.000011       0.000495          0.0
+     2        2       0.000007       0.000479          0.0
+time 0.000571 s
+RESULT task=1.4 N=8 p=3 threads=1 time=0.000571
+Entries of C:
+  C(0,0)      =      0   (printed by rank 0)
+  C(0,1)      =      6   (printed by rank 0)
+  C(1,0)      =     17   (printed by rank 0)
+  C(N-1,N-1)  =     -8   (printed by rank 2)
+  C(N/2,N/2)  =    -14   (printed by rank 1)

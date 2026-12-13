@@ -1,0 +1,126 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task3_2 512
+=== Task 3.2: ring all-reduce, m = 512, L = 8, batch = 512, S = 5, p = 2, threads = 1 ===
+Correctness of ring_allreduce:
+  ring_allreduce check n = 3        : OK (equals MPI_Allreduce)
+  ring_allreduce check n = 1001     : OK (equals MPI_Allreduce)
+  ring_allreduce check n = 1000000  : OK (equals MPI_Allreduce)
+--- training with ring_allreduce ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       0.434151         0.031480
+     1       256       0.429438         0.035992
+time 2.328251 s   (per step 0.465650 s)
+RESULT task=3.2 method=ring m=512 p=2 threads=1 time=2.328251 per_step=0.465650
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+
+--- all-reduce benchmark, p = 2 (time of one all-reduce, slowest process) ---
+  data           ring (s) MPI_Allreduce (s)   Reduce+Bcast (s)
+  1 KB         0.00005753       0.00003966         0.00005464
+RESULT task=3.2 bench=1 KB p=2 ring=0.00005753 allreduce=0.00003966 reduce_bcast=0.00005464
+  1 MB         0.00160312       0.00179934         0.00310946
+RESULT task=3.2 bench=1 MB p=2 ring=0.00160312 allreduce=0.00179934 reduce_bcast=0.00310946
+  64 MB        0.11013468       0.09663280         0.19426290
+RESULT task=3.2 bench=64 MB p=2 ring=0.11013468 allreduce=0.09663280 reduce_bcast=0.19426290
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 3 bin/task3_2 512
+=== Task 3.2: ring all-reduce, m = 512, L = 8, batch = 512, S = 5, p = 3, threads = 1 ===
+Correctness of ring_allreduce:
+  ring_allreduce check n = 3        : OK (equals MPI_Allreduce)
+  ring_allreduce check n = 1001     : OK (equals MPI_Allreduce)
+  ring_allreduce check n = 1000000  : OK (equals MPI_Allreduce)
+--- training with ring_allreduce ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       171       0.280513         0.072301
+     1       171       0.315927         0.036745
+     2       170       0.278697         0.073820
+time 1.764176 s   (per step 0.352835 s)
+RESULT task=3.2 method=ring m=512 p=3 threads=1 time=1.764176 per_step=0.352835
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+
+--- all-reduce benchmark, p = 3 (time of one all-reduce, slowest process) ---
+  data           ring (s) MPI_Allreduce (s)   Reduce+Bcast (s)
+  1 KB         0.00014567       0.00004285         0.00006761
+RESULT task=3.2 bench=1 KB p=3 ring=0.00014567 allreduce=0.00004285 reduce_bcast=0.00006761
+  1 MB         0.00228539       0.00465312         0.00445662
+RESULT task=3.2 bench=1 MB p=3 ring=0.00228539 allreduce=0.00465312 reduce_bcast=0.00445662
+  64 MB        0.16703836       0.36920317         0.35429978
+RESULT task=3.2 bench=64 MB p=3 ring=0.16703836 allreduce=0.36920317 reduce_bcast=0.35429978
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task3_2 512
+=== Task 3.2: ring all-reduce, m = 512, L = 8, batch = 512, S = 5, p = 4, threads = 1 ===
+Correctness of ring_allreduce:
+  ring_allreduce check n = 3        : OK (equals MPI_Allreduce)
+  ring_allreduce check n = 1001     : OK (equals MPI_Allreduce)
+  ring_allreduce check n = 1000000  : OK (equals MPI_Allreduce)
+--- training with ring_allreduce ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       128       0.236229         0.074327
+     1       128       0.222147         0.088411
+     2       128       0.214887         0.095221
+     3       128       0.247757         0.061503
+time 1.553015 s   (per step 0.310603 s)
+RESULT task=3.2 method=ring m=512 p=4 threads=1 time=1.553015 per_step=0.310603
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+
+--- all-reduce benchmark, p = 4 (time of one all-reduce, slowest process) ---
+  data           ring (s) MPI_Allreduce (s)   Reduce+Bcast (s)
+  1 KB         0.00027408       0.00004411         0.00005634
+RESULT task=3.2 bench=1 KB p=4 ring=0.00027408 allreduce=0.00004411 reduce_bcast=0.00005634
+  1 MB         0.00368293       0.00454101         0.00924255
+RESULT task=3.2 bench=1 MB p=4 ring=0.00368293 allreduce=0.00454101 reduce_bcast=0.00924255
+  64 MB        0.17208091       0.30888653         0.49183504
+RESULT task=3.2 bench=64 MB p=4 ring=0.17208091 allreduce=0.30888653 reduce_bcast=0.49183504
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task3_2 512
+=== Task 3.2: ring all-reduce, m = 512, L = 8, batch = 512, S = 5, p = 8, threads = 1 ===
+Correctness of ring_allreduce:
+  ring_allreduce check n = 3        : OK (equals MPI_Allreduce)
+  ring_allreduce check n = 1001     : OK (equals MPI_Allreduce)
+  ring_allreduce check n = 1000000  : OK (equals MPI_Allreduce)
+--- training with ring_allreduce ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0        64       0.136737         0.085972
+     1        64       0.151674         0.070672
+     2        64       0.138931         0.083978
+     3        64       0.127060         0.096002
+     4        64       0.144983         0.078185
+     5        64       0.135450         0.087849
+     6        64       0.149374         0.073755
+     7        64       0.145612         0.077605
+time 1.116633 s   (per step 0.223327 s)
+RESULT task=3.2 method=ring m=512 p=8 threads=1 time=1.116633 per_step=0.223327
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) =   rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 4: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 6: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+-0.00079345703125
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 5: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 7: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+
+--- all-reduce benchmark, p = 8 (time of one all-reduce, slowest process) ---
+  data           ring (s) MPI_Allreduce (s)   Reduce+Bcast (s)
+  1 KB         0.00062287       0.00004881         0.00006714
+RESULT task=3.2 bench=1 KB p=8 ring=0.00062287 allreduce=0.00004881 reduce_bcast=0.00006714
+  1 MB         0.00522488       0.00566438         0.01106530
+RESULT task=3.2 bench=1 MB p=8 ring=0.00522488 allreduce=0.00566438 reduce_bcast=0.01106530
+  64 MB        0.25069976       0.49681679         0.77576613
+RESULT task=3.2 bench=64 MB p=8 ring=0.25069976 allreduce=0.49681679 reduce_bcast=0.77576613

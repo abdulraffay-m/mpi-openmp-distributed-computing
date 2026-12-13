@@ -1,0 +1,530 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 1, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.758502     0.000170       0.000038
+time 1.758683 s   (per step 0.175868 s)
+RESULT task=2.3 mode=overlap n=1000000 p=1 threads=1 time=1.758683 per_step=0.175868 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.797016     0.000135       0.000013
+time 1.797160 s   (per step 0.179716 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=1 threads=1 time=1.797160 per_step=0.179716 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 1, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.756639     0.000170       0.000038
+time 1.756818 s   (per step 0.175682 s)
+RESULT task=2.3 mode=overlap n=1000000 p=1 threads=1 time=1.756818 per_step=0.175682 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.742190     0.000136       0.000012
+time 1.742336 s   (per step 0.174234 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=1 threads=1 time=1.742336 per_step=0.174234 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 1, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.786767     0.000167       0.000057
+time 1.786945 s   (per step 0.178695 s)
+RESULT task=2.3 mode=overlap n=1000000 p=1 threads=1 time=1.786945 per_step=0.178695 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.694191     0.000137       0.000014
+time 1.694338 s   (per step 0.169434 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=1 threads=1 time=1.694338 per_step=0.169434 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 1, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.821152     0.000174       0.000052
+time 1.821339 s   (per step 0.182134 s)
+RESULT task=2.3 mode=overlap n=1000000 p=1 threads=1 time=1.821339 per_step=0.182134 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.680807     0.000160       0.000016
+time 1.680977 s   (per step 0.168098 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=1 threads=1 time=1.680977 per_step=0.168098 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 1, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.714350     0.000183       0.000036
+time 1.714544 s   (per step 0.171454 s)
+RESULT task=2.3 mode=overlap n=1000000 p=1 threads=1 time=1.714544 per_step=0.171454 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0   1000000     1.689547     0.000203       0.000013
+time 1.689760 s   (per step 0.168976 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=1 threads=1 time=1.689760 per_step=0.168976 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 0)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 2, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.163306     0.002817       0.000767
+     1    500000     0.901320     0.171970       0.170536
+time 1.166258 s   (per step 0.116626 s)
+RESULT task=2.3 mode=overlap n=1000000 p=2 threads=1 time=1.166258 per_step=0.116626 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.058598     0.002190       0.000372
+     1    500000     0.817498     0.222267       0.220304
+time 1.060890 s   (per step 0.106089 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=2 threads=1 time=1.060890 per_step=0.106089 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 2, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.160381     0.002508       0.000776
+     1    500000     0.925704     0.136566       0.134281
+time 1.163008 s   (per step 0.116301 s)
+RESULT task=2.3 mode=overlap n=1000000 p=2 threads=1 time=1.163008 per_step=0.116301 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.155462     0.002542       0.000490
+     1    500000     0.889511     0.235582       0.233706
+time 1.158109 s   (per step 0.115811 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=2 threads=1 time=1.158109 per_step=0.115811 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 2, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.084203     0.002351       0.000670
+     1    500000     0.830488     0.138370       0.137130
+time 1.086749 s   (per step 0.108675 s)
+RESULT task=2.3 mode=overlap n=1000000 p=2 threads=1 time=1.086749 per_step=0.108675 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.202949     0.002111       0.000423
+     1    500000     0.907106     0.278153       0.276210
+time 1.205190 s   (per step 0.120519 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=2 threads=1 time=1.205190 per_step=0.120519 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 2, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.213997     0.002320       0.000648
+     1    500000     0.937079     0.157958       0.156775
+time 1.216522 s   (per step 0.121652 s)
+RESULT task=2.3 mode=overlap n=1000000 p=2 threads=1 time=1.216522 per_step=0.121652 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.091624     0.001955       0.000389
+     1    500000     0.837204     0.227925       0.226099
+time 1.093708 s   (per step 0.109371 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=2 threads=1 time=1.093708 per_step=0.109371 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 2, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.243148     0.002394       0.000709
+     1    500000     0.904507     0.184390       0.183085
+time 1.245672 s   (per step 0.124567 s)
+RESULT task=2.3 mode=overlap n=1000000 p=2 threads=1 time=1.245672 per_step=0.124567 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    500000     1.195222     0.002172       0.000410
+     1    500000     0.907998     0.257006       0.254703
+time 1.197582 s   (per step 0.119758 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=2 threads=1 time=1.197582 per_step=0.119758 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 1)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 4, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.865489     0.003474       0.001302
+     1    250000     0.514230     0.240412       0.238698
+     2    250000     0.530298     0.159989       0.157720
+     3    250000     0.546476     0.208117       0.205997
+time 0.869061 s   (per step 0.086906 s)
+RESULT task=2.3 mode=overlap n=1000000 p=4 threads=1 time=0.869061 per_step=0.086906 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.849188     0.003705       0.001927
+     1    250000     0.552003     0.269858       0.268043
+     2    250000     0.510450     0.273484       0.271484
+     3    250000     0.480247     0.344704       0.342854
+time 0.853007 s   (per step 0.085301 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=4 threads=1 time=0.853007 per_step=0.085301 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 4, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.915671     0.004526       0.001537
+     1    250000     0.601472     0.237115       0.234610
+     2    250000     0.627547     0.101499       0.098720
+     3    250000     0.681699     0.156836       0.153628
+time 0.920383 s   (per step 0.092038 s)
+RESULT task=2.3 mode=overlap n=1000000 p=4 threads=1 time=0.920383 per_step=0.092038 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.783733     0.022081       0.019480
+     1    250000     0.531676     0.236286       0.233778
+     2    250000     0.535652     0.206861       0.204273
+     3    250000     0.553400     0.224089       0.221551
+time 0.805959 s   (per step 0.080596 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=4 threads=1 time=0.805959 per_step=0.080596 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 4, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.820736     0.003744       0.001145
+     1    250000     0.532560     0.224521       0.211748
+     2    250000     0.535085     0.156782       0.153702
+     3    250000     0.527845     0.229152       0.215203
+time 0.824583 s   (per step 0.082458 s)
+RESULT task=2.3 mode=overlap n=1000000 p=4 threads=1 time=0.824583 per_step=0.082458 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.838618     0.002146       0.000373
+     1    250000     0.477501     0.333365       0.331622
+     2    250000     0.517868     0.294690       0.292228
+     3    250000     0.509058     0.317202       0.315319
+time 0.840858 s   (per step 0.084086 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=4 threads=1 time=0.840858 per_step=0.084086 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 4, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.785139     0.003919       0.001183
+     1    250000     0.503516     0.213758       0.211724
+     2    250000     0.499782     0.131441       0.129225
+     3    250000     0.507187     0.210046       0.206919
+time 0.789160 s   (per step 0.078916 s)
+RESULT task=2.3 mode=overlap n=1000000 p=4 threads=1 time=0.789160 per_step=0.078916 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.757988     0.002655       0.000935
+     1    250000     0.500080     0.241969       0.240283
+     2    250000     0.475493     0.253641       0.251483
+     3    250000     0.488992     0.258519       0.256730
+time 0.760747 s   (per step 0.076075 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=4 threads=1 time=0.760747 per_step=0.076075 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 4, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.818304     0.003561       0.001360
+     1    250000     0.494136     0.263032       0.261210
+     2    250000     0.526068     0.146872       0.144565
+     3    250000     0.468706     0.288431       0.285743
+time 0.821957 s   (per step 0.082196 s)
+RESULT task=2.3 mode=overlap n=1000000 p=4 threads=1 time=0.821957 per_step=0.082196 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    250000     0.714218     0.012932       0.011383
+     1    250000     0.551840     0.161284       0.159889
+     2    250000     0.502457     0.168215       0.166144
+     3    250000     0.535393     0.159969       0.158420
+time 0.727248 s   (per step 0.072725 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=4 threads=1 time=0.727248 per_step=0.072725 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 3)
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 8, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.645749     0.003350       0.001272
+     1    125000     0.337891     0.248451       0.241781
+     2    125000     0.339369     0.204310       0.201787
+     3    125000     0.334913     0.152922       0.145617
+     4    125000     0.325724     0.106533       0.098345
+     5    125000     0.321726     0.165900       0.158971
+     6    125000     0.323200     0.220356       0.217690
+     7    125000     0.349405     0.236832       0.233962
+time 0.649212 s   (per step 0.064921 s)
+RESULT task=2.3 mode=overlap n=1000000 p=8 threads=1 time=0.649212 per_step=0.064921 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.655520     0.001889       0.000371
+     1    125000     0.301159     0.330967       0.329241
+     2    125000     0.271852     0.329321       0.327984
+     3    125000     0.249742     0.317309       0.315766
+     4    125000     0.291069     0.255935       0.254537
+     5    125000     0.244125     0.339188       0.337563
+     6    125000     0.294435     0.294596       0.293056
+     7    125000     0.275347     0.357546       0.355939
+time 0.657552 s   (per step 0.065755 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=8 threads=1 time=0.657552 per_step=0.065755 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 2 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 8, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.580262     0.003490       0.001245
+     1    125000     0.326997     0.187538       0.185422
+     2    125000     0.316370     0.158305       0.156206
+     3    125000     0.324099     0.105195       0.102805
+     4    125000     0.338523     0.045435       0.043191
+     5    125000     0.332999     0.096113       0.093687
+     6    125000     0.306185     0.168418       0.166072
+     7    125000     0.306124     0.208335       0.196957
+time 0.583833 s   (per step 0.058383 s)
+RESULT task=2.3 mode=overlap n=1000000 p=8 threads=1 time=0.583833 per_step=0.058383 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.644046     0.001983       0.000456
+     1    125000     0.288986     0.317833       0.316192
+     2    125000     0.280877     0.286215       0.284814
+     3    125000     0.295810     0.242725       0.240938
+     4    125000     0.293284     0.195832       0.194319
+     5    125000     0.282706     0.255573       0.253950
+     6    125000     0.279948     0.283187       0.281626
+     7    125000     0.289774     0.316714       0.314710
+time 0.646148 s   (per step 0.064615 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=8 threads=1 time=0.646148 per_step=0.064615 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 3 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 8, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.588323     0.003594       0.001258
+     1    125000     0.342582     0.191727       0.189444
+     2    125000     0.324690     0.163497       0.160034
+     3    125000     0.335443     0.094617       0.091632
+     4    125000     0.352833     0.006730       0.004398
+     5    125000     0.326357     0.103482       0.100024
+     6    125000     0.317310     0.170732       0.168020
+     7    125000     0.314261     0.219968       0.216959
+time 0.592013 s   (per step 0.059201 s)
+RESULT task=2.3 mode=overlap n=1000000 p=8 threads=1 time=0.592013 per_step=0.059201 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.614773     0.001909       0.000427
+     1    125000     0.303830     0.273288       0.271576
+     2    125000     0.268389     0.266261       0.264819
+     3    125000     0.293292     0.210238       0.208637
+     4    125000     0.258502     0.209792       0.208015
+     5    125000     0.284181     0.222974       0.221544
+     6    125000     0.316453     0.228738       0.227512
+     7    125000     0.294761     0.280214       0.278728
+time 0.616782 s   (per step 0.061678 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=8 threads=1 time=0.616782 per_step=0.061678 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 4 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 8, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.577494     0.003374       0.001025
+     1    125000     0.341145     0.179603       0.177575
+     2    125000     0.334290     0.142301       0.140167
+     3    125000     0.315632     0.121807       0.119481
+     4    125000     0.306193     0.088219       0.085778
+     5    125000     0.318532     0.118772       0.116247
+     6    125000     0.321571     0.155024       0.152478
+     7    125000     0.339976     0.180716       0.178146
+time 0.581031 s   (per step 0.058103 s)
+RESULT task=2.3 mode=overlap n=1000000 p=8 threads=1 time=0.581031 per_step=0.058103 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.615659     0.003547       0.000384
+     1    125000     0.286596     0.291691       0.289537
+     2    125000     0.302515     0.261178       0.259910
+     3    125000     0.275771     0.246602       0.244954
+     4    125000     0.299508     0.206951       0.205306
+     5    125000     0.294142     0.222035       0.220318
+     6    125000     0.264840     0.289345       0.286713
+     7    125000     0.277011     0.305565       0.303986
+time 0.619337 s   (per step 0.061934 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=8 threads=1 time=0.619337 per_step=0.061934 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+### run 5 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 8 bin/task2_3 1000000
+=== Task 2.3: Version B (halo exchange), n = 1000000, p = 8, threads = 1, T = 10 ===
+bytes received per process per step = 32768
+--- overlap: interior rows computed BEFORE MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.620834     0.003253       0.001137
+     1    125000     0.337373     0.225057       0.222564
+     2    125000     0.344257     0.153059       0.150687
+     3    125000     0.303552     0.125211       0.122740
+     4    125000     0.332839     0.025503       0.022875
+     5    125000     0.284303     0.144473       0.141987
+     6    125000     0.331442     0.165845       0.163449
+     7    125000     0.265903     0.296484       0.294003
+time 0.624195 s   (per step 0.062419 s)
+RESULT task=2.3 mode=overlap n=1000000 p=8 threads=1 time=0.624195 per_step=0.062419 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)
+--- no overlap: all rows computed AFTER MPI_Waitall ---
+  rank      rows     comp (s)     comm (s)    Waitall (s)
+     0    125000     0.570281     0.001868       0.000358
+     1    125000     0.287310     0.235128       0.233650
+     2    125000     0.287827     0.186169       0.184810
+     3    125000     0.294204     0.173976       0.172577
+     4    125000     0.275079     0.184180       0.182751
+     5    125000     0.283632     0.177604       0.176238
+     6    125000     0.277768     0.209354       0.207662
+     7    125000     0.268915     0.266465       0.264893
+time 0.572322 s   (per step 0.057232 s)
+RESULT task=2.3 mode=nooverlap n=1000000 p=8 threads=1 time=0.572322 per_step=0.057232 bytes_per_step=32768
+Entries of H after T = 10 steps:
+  H(0,0)      = 0.500882792529   (printed by rank 0)
+  H(12345,7)  = 0.499154198420   (printed by rank 0)
+  H(n-1,15)   = 0.492279183027   (printed by rank 7)

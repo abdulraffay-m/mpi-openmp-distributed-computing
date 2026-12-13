@@ -1,0 +1,385 @@
+### run 1 : env OMP_NUM_THREADS=1 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    3.032661   0.303266
+OpenMP static            1    0.500882792529   0.499154198420   0.492279183027    2.486997   0.248700
+OpenMP dynamic,64        1    0.500882792529   0.499154198420   0.492279183027    1.919369   0.191937
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0         10160271           10160271
+  max / average : static 1.00, dynamic 1.00  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=3.032661 per_step=0.303266
+RESULT task=2.1 version=static n=1000000 threads=1 time=2.486997 per_step=0.248700
+RESULT task=2.1 version=dynamic64 n=1000000 threads=1 time=1.919369 per_step=0.191937
+
+### run 2 : env OMP_NUM_THREADS=1 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.735270   0.273527
+OpenMP static            1    0.500882792529   0.499154198420   0.492279183027    2.514890   0.251489
+OpenMP dynamic,64        1    0.500882792529   0.499154198420   0.492279183027    1.835391   0.183539
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0         10160271           10160271
+  max / average : static 1.00, dynamic 1.00  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.735270 per_step=0.273527
+RESULT task=2.1 version=static n=1000000 threads=1 time=2.514890 per_step=0.251489
+RESULT task=2.1 version=dynamic64 n=1000000 threads=1 time=1.835391 per_step=0.183539
+
+### run 3 : env OMP_NUM_THREADS=1 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.519195   0.251919
+OpenMP static            1    0.500882792529   0.499154198420   0.492279183027    2.327648   0.232765
+OpenMP dynamic,64        1    0.500882792529   0.499154198420   0.492279183027    1.773201   0.177320
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0         10160271           10160271
+  max / average : static 1.00, dynamic 1.00  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.519195 per_step=0.251919
+RESULT task=2.1 version=static n=1000000 threads=1 time=2.327648 per_step=0.232765
+RESULT task=2.1 version=dynamic64 n=1000000 threads=1 time=1.773201 per_step=0.177320
+
+### run 4 : env OMP_NUM_THREADS=1 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.403570   0.240357
+OpenMP static            1    0.500882792529   0.499154198420   0.492279183027    2.466150   0.246615
+OpenMP dynamic,64        1    0.500882792529   0.499154198420   0.492279183027    1.756528   0.175653
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0         10160271           10160271
+  max / average : static 1.00, dynamic 1.00  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.403570 per_step=0.240357
+RESULT task=2.1 version=static n=1000000 threads=1 time=2.466150 per_step=0.246615
+RESULT task=2.1 version=dynamic64 n=1000000 threads=1 time=1.756528 per_step=0.175653
+
+### run 5 : env OMP_NUM_THREADS=1 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.420433   0.242043
+OpenMP static            1    0.500882792529   0.499154198420   0.492279183027    2.438453   0.243845
+OpenMP dynamic,64        1    0.500882792529   0.499154198420   0.492279183027    1.776687   0.177669
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0         10160271           10160271
+  max / average : static 1.00, dynamic 1.00  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.420433 per_step=0.242043
+RESULT task=2.1 version=static n=1000000 threads=1 time=2.438453 per_step=0.243845
+RESULT task=2.1 version=dynamic64 n=1000000 threads=1 time=1.776687 per_step=0.177669
+
+### run 1 : env OMP_NUM_THREADS=2 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.545878   0.254588
+OpenMP static            2    0.500882792529   0.499154198420   0.492279183027    1.441113   0.144111
+OpenMP dynamic,64        2    0.500882792529   0.499154198420   0.492279183027    1.125183   0.112518
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          6162142            5162612
+       1          3998129            4997659
+  max / average : static 1.21, dynamic 1.02  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.545878 per_step=0.254588
+RESULT task=2.1 version=static n=1000000 threads=2 time=1.441113 per_step=0.144111
+RESULT task=2.1 version=dynamic64 n=1000000 threads=2 time=1.125183 per_step=0.112518
+
+### run 2 : env OMP_NUM_THREADS=2 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.365723   0.236572
+OpenMP static            2    0.500882792529   0.499154198420   0.492279183027    1.483724   0.148372
+OpenMP dynamic,64        2    0.500882792529   0.499154198420   0.492279183027    1.081496   0.108150
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          6162142            4856566
+       1          3998129            5303705
+  max / average : static 1.21, dynamic 1.04  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.365723 per_step=0.236572
+RESULT task=2.1 version=static n=1000000 threads=2 time=1.483724 per_step=0.148372
+RESULT task=2.1 version=dynamic64 n=1000000 threads=2 time=1.081496 per_step=0.108150
+
+### run 3 : env OMP_NUM_THREADS=2 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.532770   0.253277
+OpenMP static            2    0.500882792529   0.499154198420   0.492279183027    1.439336   0.143934
+OpenMP dynamic,64        2    0.500882792529   0.499154198420   0.492279183027    1.084755   0.108475
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          6162142            5071467
+       1          3998129            5088804
+  max / average : static 1.21, dynamic 1.00  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.532770 per_step=0.253277
+RESULT task=2.1 version=static n=1000000 threads=2 time=1.439336 per_step=0.143934
+RESULT task=2.1 version=dynamic64 n=1000000 threads=2 time=1.084755 per_step=0.108475
+
+### run 4 : env OMP_NUM_THREADS=2 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.520205   0.252021
+OpenMP static            2    0.500882792529   0.499154198420   0.492279183027    1.502393   0.150239
+OpenMP dynamic,64        2    0.500882792529   0.499154198420   0.492279183027    1.115327   0.111533
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          6162142            5038030
+       1          3998129            5122241
+  max / average : static 1.21, dynamic 1.01  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.520205 per_step=0.252021
+RESULT task=2.1 version=static n=1000000 threads=2 time=1.502393 per_step=0.150239
+RESULT task=2.1 version=dynamic64 n=1000000 threads=2 time=1.115327 per_step=0.111533
+
+### run 5 : env OMP_NUM_THREADS=2 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.443103   0.244310
+OpenMP static            2    0.500882792529   0.499154198420   0.492279183027    1.448258   0.144826
+OpenMP dynamic,64        2    0.500882792529   0.499154198420   0.492279183027    1.065971   0.106597
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          6162142            5140046
+       1          3998129            5020225
+  max / average : static 1.21, dynamic 1.01  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.443103 per_step=0.244310
+RESULT task=2.1 version=static n=1000000 threads=2 time=1.448258 per_step=0.144826
+RESULT task=2.1 version=dynamic64 n=1000000 threads=2 time=1.065971 per_step=0.106597
+
+### run 1 : env OMP_NUM_THREADS=4 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.483569   0.248357
+OpenMP static            4    0.500882792529   0.499154198420   0.492279183027    1.059163   0.105916
+OpenMP dynamic,64        4    0.500882792529   0.499154198420   0.492279183027    0.669717   0.066972
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          4162536            3095286
+       1          1999606            2713046
+       2          1999156            2159569
+       3          1998973            2192370
+  max / average : static 1.64, dynamic 1.22  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.483569 per_step=0.248357
+RESULT task=2.1 version=static n=1000000 threads=4 time=1.059163 per_step=0.105916
+RESULT task=2.1 version=dynamic64 n=1000000 threads=4 time=0.669717 per_step=0.066972
+
+### run 2 : env OMP_NUM_THREADS=4 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.442536   0.244254
+OpenMP static            4    0.500882792529   0.499154198420   0.492279183027    0.963658   0.096366
+OpenMP dynamic,64        4    0.500882792529   0.499154198420   0.492279183027    0.683282   0.068328
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          4162536            3087622
+       1          1999606            2178575
+       2          1999156            2262577
+       3          1998973            2631497
+  max / average : static 1.64, dynamic 1.22  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.442536 per_step=0.244254
+RESULT task=2.1 version=static n=1000000 threads=4 time=0.963658 per_step=0.096366
+RESULT task=2.1 version=dynamic64 n=1000000 threads=4 time=0.683282 per_step=0.068328
+
+### run 3 : env OMP_NUM_THREADS=4 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.508332   0.250833
+OpenMP static            4    0.500882792529   0.499154198420   0.492279183027    1.111799   0.111180
+OpenMP dynamic,64        4    0.500882792529   0.499154198420   0.492279183027    0.669062   0.066906
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          4162536            2730446
+       1          1999606            2287501
+       2          1999156            2863165
+       3          1998973            2279159
+  max / average : static 1.64, dynamic 1.13  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.508332 per_step=0.250833
+RESULT task=2.1 version=static n=1000000 threads=4 time=1.111799 per_step=0.111180
+RESULT task=2.1 version=dynamic64 n=1000000 threads=4 time=0.669062 per_step=0.066906
+
+### run 4 : env OMP_NUM_THREADS=4 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.489608   0.248961
+OpenMP static            4    0.500882792529   0.499154198420   0.492279183027    1.038404   0.103840
+OpenMP dynamic,64        4    0.500882792529   0.499154198420   0.492279183027    0.678570   0.067857
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          4162536            2507143
+       1          1999606            2534918
+       2          1999156            2569796
+       3          1998973            2548414
+  max / average : static 1.64, dynamic 1.01  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.489608 per_step=0.248961
+RESULT task=2.1 version=static n=1000000 threads=4 time=1.038404 per_step=0.103840
+RESULT task=2.1 version=dynamic64 n=1000000 threads=4 time=0.678570 per_step=0.067857
+
+### run 5 : env OMP_NUM_THREADS=4 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    3.516966   0.351697
+OpenMP static            4    0.500882792529   0.499154198420   0.492279183027    0.986398   0.098640
+OpenMP dynamic,64        4    0.500882792529   0.499154198420   0.492279183027    0.655677   0.065568
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          4162536            2605442
+       1          1999606            2544960
+       2          1999156            2549070
+       3          1998973            2460799
+  max / average : static 1.64, dynamic 1.03  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=3.516966 per_step=0.351697
+RESULT task=2.1 version=static n=1000000 threads=4 time=0.986398 per_step=0.098640
+RESULT task=2.1 version=dynamic64 n=1000000 threads=4 time=0.655677 per_step=0.065568
+
+### run 1 : env OMP_NUM_THREADS=6 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.472697   0.247270
+OpenMP static            6    0.500882792529   0.499154198420   0.492279183027    0.884799   0.088480
+OpenMP dynamic,64        6    0.500882792529   0.499154198420   0.492279183027    0.488459   0.048846
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          3495756            1619721
+       1          1334248            1541367
+       2          1332147            1735636
+       3          1332976            1709021
+       4          1332892            1665809
+       5          1332252            1888717
+  max / average : static 2.06, dynamic 1.12  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.472697 per_step=0.247270
+RESULT task=2.1 version=static n=1000000 threads=6 time=0.884799 per_step=0.088480
+RESULT task=2.1 version=dynamic64 n=1000000 threads=6 time=0.488459 per_step=0.048846
+
+### run 2 : env OMP_NUM_THREADS=6 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.401751   0.240175
+OpenMP static            6    0.500882792529   0.499154198420   0.492279183027    0.940038   0.094004
+OpenMP dynamic,64        6    0.500882792529   0.499154198420   0.492279183027    0.557657   0.055766
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          3495756            1598971
+       1          1334248            2068685
+       2          1332147            1729221
+       3          1332976            1455683
+       4          1332892            1690226
+       5          1332252            1617485
+  max / average : static 2.06, dynamic 1.22  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.401751 per_step=0.240175
+RESULT task=2.1 version=static n=1000000 threads=6 time=0.940038 per_step=0.094004
+RESULT task=2.1 version=dynamic64 n=1000000 threads=6 time=0.557657 per_step=0.055766
+
+### run 3 : env OMP_NUM_THREADS=6 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.600807   0.260081
+OpenMP static            6    0.500882792529   0.499154198420   0.492279183027    0.893866   0.089387
+OpenMP dynamic,64        6    0.500882792529   0.499154198420   0.492279183027    0.485467   0.048547
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          3495756            1712944
+       1          1334248            1882253
+       2          1332147            1780723
+       3          1332976            1629497
+       4          1332892            1583368
+       5          1332252            1571486
+  max / average : static 2.06, dynamic 1.11  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.600807 per_step=0.260081
+RESULT task=2.1 version=static n=1000000 threads=6 time=0.893866 per_step=0.089387
+RESULT task=2.1 version=dynamic64 n=1000000 threads=6 time=0.485467 per_step=0.048547
+
+### run 4 : env OMP_NUM_THREADS=6 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.436769   0.243677
+OpenMP static            6    0.500882792529   0.499154198420   0.492279183027    0.891576   0.089158
+OpenMP dynamic,64        6    0.500882792529   0.499154198420   0.492279183027    0.493827   0.049383
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          3495756            1962198
+       1          1334248            1558038
+       2          1332147            1963952
+       3          1332976            1561976
+       4          1332892            1567406
+       5          1332252            1546701
+  max / average : static 2.06, dynamic 1.16  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.436769 per_step=0.243677
+RESULT task=2.1 version=static n=1000000 threads=6 time=0.891576 per_step=0.089158
+RESULT task=2.1 version=dynamic64 n=1000000 threads=6 time=0.493827 per_step=0.049383
+
+### run 5 : env OMP_NUM_THREADS=6 bin/task2_1 1000000
+=== Task 2.1: CSR step with OpenMP, n = 1000000, links = 10160271, T = 10 ===
+
+version            threads            H(0,0)       H(12345,7)        H(n-1,15)    time (s)   per step
+serial                   1    0.500882792529   0.499154198420   0.492279183027    2.581346   0.258135
+OpenMP static            6    0.500882792529   0.499154198420   0.492279183027    0.943314   0.094331
+OpenMP dynamic,64        6    0.500882792529   0.499154198420   0.492279183027    0.499626   0.049963
+
+Links handled by each thread (per step):
+  thread           static dynamic,64 (1 run)
+       0          3495756            1653034
+       1          1334248            1566701
+       2          1332147            1988191
+       3          1332976            1937711
+       4          1332892            1557893
+       5          1332252            1456741
+  max / average : static 2.06, dynamic 1.17  (1.00 = perfectly balanced)
+
+RESULT task=2.1 version=serial n=1000000 threads=1 time=2.581346 per_step=0.258135
+RESULT task=2.1 version=static n=1000000 threads=6 time=0.943314 per_step=0.094331
+RESULT task=2.1 version=dynamic64 n=1000000 threads=6 time=0.499626 per_step=0.049963
+

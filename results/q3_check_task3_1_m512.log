@@ -1,0 +1,112 @@
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 1 bin/task3_1 512
+=== Task 3.1: training with collectives, m = 512, L = 8, batch = 512, S = 5, p = 1, threads = 1 ===
+--- (a) MPI_Reduce + MPI_Bcast ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       0.740339         0.000114
+time 3.702277 s   (per step 0.740455 s)
+RESULT task=3.1 method=reduce_bcast m=512 p=1 threads=1 time=3.702277 per_step=0.740455
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+--- (b) MPI_Allreduce ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       512       0.647952         0.000075
+time 3.240141 s   (per step 0.648028 s)
+RESULT task=3.1 method=allreduce m=512 p=1 threads=1 time=3.240141 per_step=0.648028
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 2 bin/task3_1 512
+=== Task 3.1: training with collectives, m = 512, L = 8, batch = 512, S = 5, p = 2, threads = 1 ===
+--- (a) MPI_Reduce + MPI_Bcast ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       0.396027         0.070029
+     1       256       0.402226         0.063790
+time 2.330370 s   (per step 0.466074 s)
+RESULT task=3.1 method=reduce_bcast m=512 p=2 threads=1 time=2.330370 per_step=0.466074
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+--- (b) MPI_Allreduce ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       256       0.375263         0.042754
+     1       256       0.388432         0.029609
+time 2.090265 s   (per step 0.418053 s)
+RESULT task=3.1 method=allreduce m=512 p=2 threads=1 time=2.090265 per_step=0.418053
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 3 bin/task3_1 512
+=== Task 3.1: training with collectives, m = 512, L = 8, batch = 512, S = 5, p = 3, threads = 1 ===
+--- (a) MPI_Reduce + MPI_Bcast ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       171       0.249382         0.145550
+     1       171       0.305427         0.088802
+     2       170       0.289599         0.105207
+time 1.974746 s   (per step 0.394949 s)
+RESULT task=3.1 method=reduce_bcast m=512 p=3 threads=1 time=1.974746 per_step=0.394949
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) =   rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+-0.00079345703125
+--- (b) MPI_Allreduce ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       171       0.296186         0.077008
+     1       171       0.308142         0.064372
+     2       170       0.288200         0.084865
+time 1.866042 s   (per step 0.373208 s)
+RESULT task=3.1 method=allreduce m=512 p=3 threads=1 time=1.866042 per_step=0.373208
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+### run 1 : mpirun -f /etc/opt/hosts -genv OMP_NUM_THREADS 1 -n 4 bin/task3_1 512
+=== Task 3.1: training with collectives, m = 512, L = 8, batch = 512, S = 5, p = 4, threads = 1 ===
+--- (a) MPI_Reduce + MPI_Bcast ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       128       0.238057         0.133648
+     1       128       0.239970         0.131745
+     2       128       0.211194         0.160345
+     3       128       0.185872         0.185719
+time 1.858713 s   (per step 0.371743 s)
+RESULT task=3.1 method=reduce_bcast m=512 p=4 threads=1 time=1.858713 per_step=0.371743
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+--- (b) MPI_Allreduce ---
+Summed gradients after the all-reduce of step 0:
+  G0(1,2) = 33   G0(m-1,m-1) = 24   G7(m-1,m-1) = 27
+Per process (time per step):
+  rank  examples    compute (s)   all-reduce (s)
+     0       128       0.253136         0.077782
+     1       128       0.217533         0.113778
+     2       128       0.232779         0.098213
+     3       128       0.224318         0.106895
+time 1.656660 s   (per step 0.331332 s)
+RESULT task=3.1 method=allreduce m=512 p=4 threads=1 time=1.656660 per_step=0.331332
+Weights after S = 5 steps (every process):
+  rank 0: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 2: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 1: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
+  rank 3: W0(0,0) = 0.0001220703125   W0(1,2) = -0.000152587890625   W7(m-1,m-1) = -0.00079345703125
